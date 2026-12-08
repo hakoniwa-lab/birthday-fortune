@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WTBHV5QYG3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-WTBHV5QYG3');
+</script>
+<title>吉日・凶日をスマホのカレンダーに自動で入れる｜凶日と重ならない吉日だけも選べる</title>
+<meta name="description" content="一粒万倍日・天赦日・寅の日などの吉日と、不成就日・受死日・十死日を、iPhoneやGoogleカレンダーに登録すると自動で入る無料のカレンダーです。凶日と重ならない吉日だけを入れるカレンダーもあります。会員登録は要りません。">
+<link rel="canonical" href="https://hakoniwalab.com/birthday-fortune/calendar/koudoku/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="吉日・凶日をスマホのカレンダーに入れる | HAKONIWA LAB">
+<meta property="og:description" content="一粒万倍日・天赦日・不成就日などが、iPhoneやGoogleカレンダーに自動で入る無料のカレンダー。凶日と重ならない吉日だけのカレンダーもあります。">
+<meta property="og:url" content="https://hakoniwalab.com/birthday-fortune/calendar/koudoku/">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6465548593525933" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="../../css/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"お金や会員登録は要りますか？","acceptedAnswer":{"@type":"Answer","text":"どちらも要りません。カレンダーのアプリに、このサイトが公開しているカレンダーのURLを登録するだけです。"}},{"@type":"Question","name":"登録したことはこのサイトに伝わりますか？","acceptedAnswer":{"@type":"Answer","text":"名前やメールアドレスなど、あなたを特定する情報は送られません。カレンダーのアプリが、公開しているファイルを1日に1回ほど読みに来るだけです。"}},{"@type":"Question","name":"吉日と凶日が重なる日はどう考えればいいですか？","acceptedAnswer":{"@type":"Answer","text":"吉日と凶日は別々の決まりで出るので、同じ日に重なることがあります。どちらを取るかは人によって違い、月破大耗のように出典が「吉神と重なっても避ける」としているものもあります。気になる方は「凶日と重ならない吉日」のカレンダーを使ってください。"}},{"@type":"Question","name":"ほかの暦と日付が違う日があるのはなぜですか？","acceptedAnswer":{"@type":"Answer","text":"暦注は資料によって結果が違うことがあり、その差の多くは節入りの日の扱いです。このカレンダーは市販の暦の大半と同じく、節入りの日を丸一日新しい月として数えています。"}}]}</script>
+<style>
+  .kf { border-left: 4px solid var(--color-primary); }
+  .kf--bad { border-left-color: var(--color-warn-text); }
+  .kf h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+  .kf-count { font-size: 0.85rem; font-weight: 700; color: var(--color-text-muted); }
+  .kf-next-label { font-size: 0.85rem; font-weight: 700; color: var(--color-text-muted); margin: 14px 0 4px; }
+  .kf-next { list-style: none; margin: 0; padding: 0; font-size: 0.92rem; }
+  .kf-next li { padding: 6px 0; border-bottom: 1px dashed var(--color-border); }
+  .kf-next li:last-child { border-bottom: none; }
+  .kf-date { display: inline-block; min-width: 9.5em; color: var(--color-text-muted); font-variant-numeric: tabular-nums; margin-right: 6px; }
+  .kf-btns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .kf-btns .btn { flex: 1 1 13em; text-decoration: none; font-size: 0.9rem; padding: 11px 14px; }
+  .kf-btns .btn--ghost { color: var(--color-text); }
+  .kf-status { font-size: 0.82rem; color: var(--color-accent); margin: 6px 0 0; min-height: 1.2em; }
+  .kf-sample { background: var(--color-bg); border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 12px 14px; font-size: 0.88rem; line-height: 1.7; }
+  .kf-sample b { display: block; font-size: 0.95rem; margin-bottom: 4px; }
+  .kf-steps { padding-left: 1.3em; }
+  .kf-steps li { margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<div id="app" class="app">
+
+  <nav class="crumb"><a href="../../../">HAKONIWA LAB</a> ／ <a href="../../">生まれ日診断</a> ／ <a href="../">吉日カレンダー</a> ／ スマホのカレンダーに入れる</nav>
+
+  <article>
+    <header class="art-header">
+      <h1 class="art-title">吉日・凶日をスマホのカレンダーに入れる</h1>
+      <p class="art-sub">一度登録すれば、この先の吉日と凶日が自動で入ります</p>
+    </header>
+
+    <div class="card card--article">
+      <p>一粒万倍日や天赦日、不成就日などを、iPhoneのカレンダーやGoogleカレンダーに<strong>終日の予定</strong>として入れるためのカレンダーです。登録はボタンを押すだけで、この先の日付もカレンダーのアプリが自動で取りに来ます。</p>
+      <ul>
+        <li>無料で、会員登録もメールアドレスも要りません</li>
+        <li>入っている期間は<!--ics:range-->2026年1月〜2028年12月<!--/ics:range-->。毎年1月に次の年を足します</li>
+        <li>予定には、その日の意味と、<strong>重なっている吉日・凶日</strong>、詳しい記事へのリンクが書いてあります</li>
+        <li>予定は「空き時間」の扱いなので、ほかの予定とぶつかって表示されることはありません</li>
+      </ul>
+      <p class="muted">占いや暦注に科学的な根拠はありません。何かを始める日を決める後押しとして、気楽にお使いください。</p>
+      <nav class="toc">
+        <a href="#yoihi">凶日と重ならない吉日</a>
+        <a href="#kichijitsu">吉日すべて</a>
+        <a href="#kyojitsu">避けたい日</a>
+        <a href="#touroku">登録のしかた</a>
+        <a href="#keshikata">消すには</a>
+        <a href="#faq">よくある質問</a>
+      </nav>
+    </div>
+
+    <section class="card card--article kf" id="yoihi">
+      <h2>凶日と重ならない吉日 <span class="kf-count"><!--ics:count-year-->2027年<!--/ics:count-year-->は<!--ics:count-yoihi-->59日<!--/ics:count-yoihi--></span></h2>
+      <p>天赦日・一粒万倍日・己巳の日・甲子の日・寅の日・巳の日のうち、<strong>凶日(不成就日・受死日・十死日・月破大耗・三隣亡・流財日)のどれとも重ならない日だけ</strong>を入れます。週に1日ほどなので、カレンダーが埋まりません。</p>
+      <p>たとえば一粒万倍日は<!--ics:count-year-->2027年<!--/ics:count-year-->に<!--ics:ichiryu-all-->60日<!--/ics:ichiryu-all-->ありますが、凶日と重ならないのは<!--ics:ichiryu-yoi-->32日<!--/ics:ichiryu-yoi-->です(<a href="../../guide/ichiryu-manbaibi/">一粒万倍日の記事</a>)。財布の使い始めや、何かを始める日を選びたい方向けです。</p>
+      <p class="kf-next-label">これから入る予定</p>
+      <ul class="kf-next"><!--ics:next-yoihi--><li><span class="kf-date">2026年12月15日(火)</span>一粒万倍日</li><li><span class="kf-date">2026年12月16日(水)</span>天赦日・一粒万倍日・甲子の日</li><li><span class="kf-date">2026年12月27日(日)</span>一粒万倍日</li><li><span class="kf-date">2026年12月28日(月)</span>一粒万倍日</li><!--/ics:next-yoihi--></ul>
+      <div class="kf-btns">
+        <a class="btn btn--primary" data-feed="yoihi" data-target="ios" href="webcal://hakoniwalab.com/birthday-fortune/calendar/koudoku/yoihi.ics">iPhone・iPadに追加</a>
+        <a class="btn btn--ghost" data-feed="yoihi" data-target="google" href="https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fhakoniwalab.com%2Fbirthday-fortune%2Fcalendar%2Fkoudoku%2Fyoihi.ics" target="_blank" rel="noopener">Googleカレンダーに追加</a>
+        <button type="button" class="btn btn--ghost" data-feed="yoihi" data-target="copy" data-copy="https://hakoniwalab.com/birthday-fortune/calendar/koudoku/yoihi.ics">URLをコピー</button>
+      </div>
+      <p class="kf-status" aria-live="polite"></p>
+    </section>
+
+    <section class="card card--article kf" id="kichijitsu">
+      <h2>吉日すべて <span class="kf-count"><!--ics:count-year-->2027年<!--/ics:count-year-->は<!--ics:count-kichijitsu-->120日<!--/ics:count-kichijitsu--></span></h2>
+      <p>天赦日・一粒万倍日・己巳の日・甲子の日・寅の日・巳の日をすべて入れます。凶日と重なる日は、<strong>タイトルに「(不成就日と重なる)」のように書きます</strong>。重なる日も自分で見て決めたい方向けです。</p>
+      <p class="kf-next-label">これから入る予定</p>
+      <ul class="kf-next"><!--ics:next-kichijitsu--><li><span class="kf-date">2026年12月9日(水)</span>巳の日(十死日と重なる)</li><li><span class="kf-date">2026年12月15日(火)</span>一粒万倍日</li><li><span class="kf-date">2026年12月16日(水)</span>天赦日・一粒万倍日・甲子の日</li><li><span class="kf-date">2026年12月18日(金)</span>寅の日(三隣亡と重なる)</li><!--/ics:next-kichijitsu--></ul>
+      <div class="kf-btns">
+        <a class="btn btn--primary" data-feed="kichijitsu" data-target="ios" href="webcal://hakoniwalab.com/birthday-fortune/calendar/koudoku/kichijitsu.ics">iPhone・iPadに追加</a>
+        <a class="btn btn--ghost" data-feed="kichijitsu" data-target="google" href="https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fhakoniwalab.com%2Fbirthday-fortune%2Fcalendar%2Fkoudoku%2Fkichijitsu.ics" target="_blank" rel="noopener">Googleカレンダーに追加</a>
+        <button type="button" class="btn btn--ghost" data-feed="kichijitsu" data-target="copy" data-copy="https://hakoniwalab.com/birthday-fortune/calendar/koudoku/kichijitsu.ics">URLをコピー</button>
+      </div>
+      <p class="kf-status" aria-live="polite"></p>
+    </section>
+
+    <section class="card card--article kf kf--bad" id="kyojitsu">
+      <h2>避けたい日 <span class="kf-count"><!--ics:count-year-->2027年<!--/ics:count-year-->は<!--ics:count-kyojitsu-->105日<!--/ics:count-kyojitsu--></span></h2>
+      <p><a href="../../guide/fujojubi/">不成就日</a>・<a href="../../guide/jushibi-jisshibi/">受死日・十死日</a>の、何事にも凶とされる3つを入れます。吉日と重なる日はタイトルに書きます。</p>
+      <p>お金のことで避けるとされる<a href="../../guide/geppa-taimou/">月破大耗</a>・<a href="../../guide/ryuzaibi/">流財日</a>と、建築で避けるとされる<a href="../../guide/sanrinbo/">三隣亡</a>は、予定には入れず、重なる日の説明に書き添えています。凶日を6つとも入れると1年の半分近く(<!--ics:count-year-->2027年<!--/ics:count-year-->は<!--ics:count-bad6-->174日<!--/ics:count-bad6-->)が埋まってしまうためです。</p>
+      <p class="kf-next-label">これから入る予定</p>
+      <ul class="kf-next"><!--ics:next-kyojitsu--><li><span class="kf-date">2026年12月9日(水)</span>十死日(巳の日と重なる)</li><li><span class="kf-date">2026年12月13日(日)</span>不成就日</li><li><span class="kf-date">2026年12月19日(土)</span>受死日</li><li><span class="kf-date">2026年12月21日(月)</span>不成就日・十死日(己巳の日と重なる)</li><!--/ics:next-kyojitsu--></ul>
+      <div class="kf-btns">
+        <a class="btn btn--primary" data-feed="kyojitsu" data-target="ios" href="webcal://hakoniwalab.com/birthday-fortune/calendar/koudoku/kyojitsu.ics">iPhone・iPadに追加</a>
+        <a class="btn btn--ghost" data-feed="kyojitsu" data-target="google" href="https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fhakoniwalab.com%2Fbirthday-fortune%2Fcalendar%2Fkoudoku%2Fkyojitsu.ics" target="_blank" rel="noopener">Googleカレンダーに追加</a>
+        <button type="button" class="btn btn--ghost" data-feed="kyojitsu" data-target="copy" data-copy="https://hakoniwalab.com/birthday-fortune/calendar/koudoku/kyojitsu.ics">URLをコピー</button>
+      </div>
+      <p class="kf-status" aria-live="polite"></p>
+    </section>
+
+    <div class="card card--article">
+      <h2>予定に書いてあること</h2>
+      <p>2026年7月19日は、天赦日と一粒万倍日に、不成就日・受死日・三隣亡などの凶日まで重なった日でした。「吉日すべて」のカレンダーでは、この日は次のように入ります。</p>
+      <div class="kf-sample">
+        <b>天赦日・一粒万倍日(不成就日・受死日・三隣亡・流財日と重なる)</b>
+        ■天赦日 暦の上でもっとも良いとされる日。…<br>
+        ■一粒万倍日 一粒の籾が万倍に育つ日。…<br>
+        この日は凶日の不成就日・受死日・三隣亡・流財日とも重なります。…<br>
+        2026年7月19日(日) 六曜は大安<br>
+        詳しく: 天赦日・一粒万倍日の記事へのリンク
+      </div>
+      <p>「凶日と重ならない吉日」のカレンダーには、この日は入りません。</p>
+    </div>
+
+    <div class="card card--article" id="touroku">
+      <h2>登録のしかた</h2>
+      <h3>iPhone・iPad</h3>
+      <ol class="kf-steps">
+        <li>入れたいカレンダーの「iPhone・iPadに追加」を押します</li>
+        <li>カレンダーを照会(購読)するか聞かれたら「照会」を選び、出てきた画面で「追加」を押します</li>
+        <li>カレンダーのアプリに、吉日や避けたい日が終日の予定として並びます</li>
+      </ol>
+      <h3>Android・Googleカレンダー</h3>
+      <p>Googleカレンダーは、<strong>スマホのアプリからはURLでカレンダーを追加できません</strong>。パソコンのブラウザで追加すると、スマホのアプリにも出るようになります。</p>
+      <ol class="kf-steps">
+        <li>パソコンでこのページを開き、「Googleカレンダーに追加」を押します</li>
+        <li>Googleカレンダーが開いたら「追加」を押します</li>
+        <li>スマホのGoogleカレンダーに出てこないときは、アプリの設定でそのカレンダーの同期をオンにします</li>
+      </ol>
+      <h3>そのほかのカレンダー</h3>
+      <p>「URLをコピー」を押して、カレンダーのアプリの「URLで追加」「インターネットから追加」などに貼り付けます。</p>
+      <p class="muted">更新を取りに来る間隔は、カレンダーのアプリが決めます。Googleカレンダーは、登録してから予定が出るまでに時間がかかることがあります。</p>
+    </div>
+
+    <div class="card card--article" id="keshikata">
+      <h2>消すには</h2>
+      <p>カレンダーの一覧からこのカレンダーを選んで消します。iPhoneはカレンダーのアプリの「カレンダー」一覧で、名前の横の「i」から「カレンダーを削除」。Googleカレンダーはパソコンの設定で、そのカレンダーの「登録を解除」です。消すと、入っていた予定もまとめて消えます。</p>
+    </div>
+
+    <div class="card card--article" id="faq">
+      <h2>よくある質問</h2>
+      <details class="faq-item"><summary>お金や会員登録は要りますか？</summary><p>どちらも要りません。カレンダーのアプリに、このサイトが公開しているカレンダーのURLを登録するだけです。</p></details>
+      <details class="faq-item"><summary>登録したことはこのサイトに伝わりますか？</summary><p>名前やメールアドレスなど、あなたを特定する情報は送られません。カレンダーのアプリが、公開しているファイルを1日に1回ほど読みに来るだけです。</p></details>
+      <details class="faq-item"><summary>吉日と凶日が重なる日はどう考えればいいですか？</summary><p>吉日と凶日は別々の決まりで出るので、同じ日に重なることがあります。どちらを取るかは人によって違い、<a href="../../guide/geppa-taimou/">月破大耗</a>のように出典が「吉神と重なっても避ける」としているものもあります。気になる方は「凶日と重ならない吉日」のカレンダーを使ってください。</p></details>
+      <details class="faq-item"><summary>ほかの暦と日付が違う日があるのはなぜですか？</summary><p>暦注は資料によって結果が違うことがあり、その差の多くは節入りの日の扱いです。このカレンダーは市販の暦の大半と同じく、節入りの日を丸一日新しい月として数えています。</p></details>
+    </div>
+
+    <div class="card card--article">
+      <h2>あわせて使う</h2>
+      <ul>
+        <li><a href="../">吉日カレンダー</a> … 月ごとに、その日の暦注をすべて見る</li>
+        <li><a href="../glossary/">暦注の用語一覧</a> … 吉日・凶日の意味と決まり方</li>
+        <li><a href="../../guide/saikyo-kaiunbi-ranking/">最強開運日ランキング</a> … 吉日が重なる日を順位で</li>
+      </ul>
+    </div>
+  </article>
+
+  <!-- site-nav:start -->
+  <style>
+  .site-nav { margin: 40px 0 0; padding: 22px 0 0; border-top: 1px solid var(--color-border, var(--line, #dbcba0)); color: var(--color-text, var(--ink, #2b2620)); text-align: left; }
+  .site-nav__title { margin: 0 0 14px; font-size: 0.82rem; font-weight: 700; color: var(--color-text-muted, var(--muted, #6e6248)); }
+  .site-nav__title a { font-family: Georgia, "Times New Roman", serif; font-size: 0.95rem; letter-spacing: 0.04em; color: var(--color-text, var(--ink, #2b2620)); text-decoration: none; }
+  .site-nav__groups { display: grid; gap: 14px 24px; }
+  @media (min-width: 560px) { .site-nav__groups { grid-template-columns: 1fr 1fr; } }
+  .site-nav__label { margin: 0 0 4px; font-size: 0.74rem; font-weight: 700; color: var(--color-text-muted, var(--muted, #6e6248)); }
+  .site-nav__links { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 0; padding: 0; list-style: none; font-size: 0.86rem; line-height: 1.7; }
+  .site-nav__links li { margin: 0; padding: 0; }
+  .site-nav__links li::before { content: none; }
+  .site-nav__links a { color: var(--color-primary, var(--navy, #a8631f)); }
+  .site-nav__all { margin: 16px 0 0; font-size: 0.86rem; text-align: right; }
+  .site-nav__all a { color: var(--color-primary, var(--navy, #a8631f)); font-weight: 700; }
+  .app-footer a { color: var(--color-text-muted, var(--muted, #6e6248)); }
+  </style>
+  <nav class="site-nav" aria-label="HAKONIWA LABのツール">
+    <p class="site-nav__title"><a href="../../../">HAKONIWA LAB</a> の無料ツール</p>
+    <div class="site-nav__groups">
+      <div>
+        <p class="site-nav__label">家族を見送ったあとに</p>
+        <ul class="site-nav__links">
+          <li><a href="../../../houyou-calendar/">法要日程カレンダー</a></li>
+          <li><a href="../../../houyou-calendar/hayami/">年忌早見表</a></li>
+          <li><a href="../../../houyou-calendar/tetsuzuki/">死亡後の手続きの期限</a></li>
+          <li><a href="../../../houyou-calendar/pet/">ペットの法要</a></li>
+          <li><a href="../../../houyou-calendar/hakajimai/">墓じまいの段取り</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">仕事を辞めるとき・変えるとき</p>
+        <ul class="site-nav__links">
+          <li><a href="../../../resignation-letter-generator/">退職願・退職届を作る</a></li>
+          <li><a href="../../../retirement-simulator/">退職金の手取り</a></li>
+          <li><a href="../../../subsidy-checker/">使える給付金を探す</a></li>
+          <li><a href="../../../career-checker/">転職エージェントを選ぶ</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">収入と税金を知りたいとき</p>
+        <ul class="site-nav__links">
+          <li><a href="../../../takehome-calculator/">手取り年収</a></li>
+          <li><a href="../../../furusato-simulator/">ふるさと納税の上限額</a></li>
+          <li><a href="../../../sidejob-tax-simulator/">副業の税金</a></li>
+          <li><a href="../../../sidejob-checker/">向いている副業</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">備えと資産</p>
+        <ul class="site-nav__links">
+          <li><a href="../../../insurance-checker/">必要な保険</a></li>
+          <li><a href="../../../retirement-simulator/ideco/">iDeCoの受け取り方</a></li>
+          <li><a href="../../../stock-screener/">株の条件検索</a></li>
+          <li><a href="../../../sumaho/">スマホの守り点検表</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">暦と楽しみ</p>
+        <ul class="site-nav__links">
+          <li><a href="../../../birthday-fortune/">生まれ日診断</a></li>
+          <li><a href="../../../birthday-fortune/calendar/">吉日カレンダー</a></li>
+          <li><a href="../../../birthday-fortune/tools/">暦と占いの道具 一覧</a></li>
+          <li><a href="../../../meguri-log/">めぐった場所の記録</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">昔のことを調べるとき</p>
+        <ul class="site-nav__links">
+          <li><a href="../../../mukashi/">昔を調べる道具 一覧</a></li>
+          <li><a href="../../../mukashi/ryou/">1両は今のいくら</a></li>
+          <li><a href="../../../mukashi/kokumei/">旧国名と今の都道府県</a></li>
+          <li><a href="../../../mukashi/senzo/">ご先祖さかのぼり計算</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="site-nav__all"><a href="../../../">すべてのツールを見る →</a></p>
+  </nav>
+  <!-- site-nav:end -->
+
+  <footer class="app-footer">
+    <p>本サイトの内容は娯楽・話題提供を目的としたもので、結果を保証するものではありません。</p>
+    <p><a href="../../../about.html">運営者情報</a>・<a href="../../../contact.html">お問い合わせ</a>・<a href="../../../privacy.html">プライバシーポリシー</a></p>
+  </footer>
+
+</div>
+
+<script>
+  // 登録ボタンが押された回数を GA4 で数える(何人が購読しているかはサイトからは分からないため)
+  document.querySelectorAll('[data-feed]').forEach(function (el) {
+    el.addEventListener('click', function () {
+      if (typeof gtag === 'function') gtag('event', 'koyomi_feed', { feed: el.dataset.feed, target: el.dataset.target });
+      if (el.dataset.target !== 'copy') return;
+      var status = el.closest('section').querySelector('.kf-status');
+      var text = el.dataset.copy;
+      function done(ok) { status.textContent = ok ? 'URLをコピーしました。カレンダーのアプリに貼り付けてください' : 'コピーできませんでした: ' + text; }
+      // clipboard API が使えない・断られたときは、選択してコピーする昔のやり方に切り替える
+      function fallback() {
+        var ta = document.createElement('textarea');
+        ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        ta.remove();
+        done(ok);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () { done(true); }, fallback);
+      } else {
+        fallback();
+      }
+    });
+  });
+</script>
+</body>
+</html>

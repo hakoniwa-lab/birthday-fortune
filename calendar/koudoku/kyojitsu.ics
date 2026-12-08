@@ -1,0 +1,5002 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HAKONIWA LAB//koyomi-feed//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:避けたい日(HAKONIWA LAB)
+X-WR-CALDESC:何事にも凶とされる不成就日・受死日・十死
+ 日。吉日と重なる日はタイトルに書いています。 暦注
+ は資料によって違うことがあります(節入りの日を丸一
+ 日新しい月として数えています)。https://hakoniwalab.com/birt
+ hday-fortune/calendar/koudoku/
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kyojitsu-20260101@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:不成就日(一粒万倍日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の一粒万倍日とも
+ 重なります。吉日と凶日は別々の決まりで出るので、
+ 同じ日に重なることがあります。\n\n2026年1月1日(木) 元
+ 日 六曜は大安\n\n詳しく: https://hakoniwalab.com/birthday-fortune
+ /guide/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=k
+ yojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260109@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260109
+DTEND;VALUE=DATE:20260110
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は月破大耗でもあります
+ (お金について避けるとされる日)。\n\n2026年1月9日(金) 
+ 六曜は先勝\n\n詳しく: https://hakoniwalab.com/birthday-fortune/gui
+ de/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyoji
+ tsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260111@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260111
+DTEND;VALUE=DATE:20260112
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2026年1月11日(日) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260115@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260115
+DTEND;VALUE=DATE:20260116
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2026年1
+ 月15日(木) 六曜は先勝\n\n詳しく: https://hakoniwalab.com/birthd
+ ay-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calen
+ dar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260117@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260117
+DTEND;VALUE=DATE:20260118
+SUMMARY:不成就日(一粒万倍日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の一粒万倍日とも
+ 重なります。吉日と凶日は別々の決まりで出るので、
+ 同じ日に重なることがあります。\n\n2026年1月17日(土) 六
+ 曜は先負\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/
+ fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260123@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260123
+DTEND;VALUE=DATE:20260124
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2026年1月23日(金) 六曜は仏滅\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260124@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260124
+DTEND;VALUE=DATE:20260125
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は流財日でもあります(
+ お金について避けるとされる日)。\n\n2026年1月24日(土) 
+ 六曜は大安\n\n詳しく: https://hakoniwalab.com/birthday-fortune/gui
+ de/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyoji
+ tsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260127@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260127
+DTEND;VALUE=DATE:20260128
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2026年1
+ 月27日(火) 六曜は友引\n\n詳しく: https://hakoniwalab.com/birthd
+ ay-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calen
+ dar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260201@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は三隣亡でもあります(
+ 建築について避けるとされる日)。\n\n2026年2月1日(日) 六
+ 曜は先勝\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/
+ fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260204@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260204
+DTEND;VALUE=DATE:20260205
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2026年2
+ 月4日(水) 六曜は仏滅\n\n詳しく: https://hakoniwalab.com/birthda
+ y-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calend
+ ar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260205@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260205
+DTEND;VALUE=DATE:20260206
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2026年2月5日(木) 六曜は大安\n\n詳
+ しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?u
+ tm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260209@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260209
+DTEND;VALUE=DATE:20260210
+SUMMARY:不成就日(寅の日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の寅の日とも重な
+ ります。吉日と凶日は別々の決まりで出るので、同じ
+ 日に重なることがあります。\n\n2026年2月9日(月) 六曜は
+ 先負\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujoju
+ bi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260216@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260217
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2026年2
+ 月16日(月) 六曜は仏滅\n\n詳しく: https://hakoniwalab.com/birthd
+ ay-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calen
+ dar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260217@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2026年2月17日(火) 六曜は先勝\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260219@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260219
+DTEND;VALUE=DATE:20260220
+SUMMARY:不成就日(甲子の日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の甲子の日とも重
+ なります。吉日と凶日は別々の決まりで出るので、同
+ じ日に重なることがあります。\n\n2026年2月19日(木) 六曜
+ は先負\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/fuj
+ ojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260227@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260227
+DTEND;VALUE=DATE:20260228
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は月破大耗でもあります
+ (お金について避けるとされる日)。\n\n2026年2月27日(金) 
+ 六曜は大安\n\n詳しく: https://hakoniwalab.com/birthday-fortune/gui
+ de/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyoji
+ tsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260228@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260301
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2026年2
+ 月28日(土) 六曜は赤口\n\n詳しく: https://hakoniwalab.com/birthd
+ ay-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calen
+ dar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260301@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2026年3月1日(日) 六曜は先勝\n\n詳
+ しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?u
+ tm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260307@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260307
+DTEND;VALUE=DATE:20260308
+SUMMARY:不成就日・受死日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n■受死日\n暦の下段に「●」で
+ 書かれたことから黒日とも。最も重い凶日で、病気見
+ 舞い・服薬・旅行を特に避けるとされる(葬式だけは差
+ し支えないとされる)。月に2〜3日。\n\n2026年3月7日(土) 
+ 六曜は先勝\n\n詳しく: https://hakoniwalab.com/birthday-fortune/gui
+ de/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyoji
+ tsu\nhttps://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_
+ source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260308@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+SUMMARY:十死日(巳の日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の巳の日とも重なります。吉日と凶日は別々の
+ 決まりで出るので、同じ日に重なることがあります。\n
+ \n2026年3月8日(日) 六曜は友引\n\n詳しく: https://hakoniwalab.c
+ om/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_med
+ ium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260315@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260315
+DTEND;VALUE=DATE:20260316
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2026年3月15日(日) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260319@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260319
+DTEND;VALUE=DATE:20260320
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2026年3月19日(木) 六曜は友引\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260320@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:不成就日・十死日(巳の日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n■十死日\n受死日に次ぐ凶日。
+ 何事にも凶とされ、受死日と違って葬式も避けるとさ
+ れる。\n\nこの日は吉日の巳の日とも重なります。吉日
+ と凶日は別々の決まりで出るので、同じ日に重なるこ
+ とがあります。\n\n2026年3月20日(金) 春分の日 六曜は先
+ 負\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/
+ ?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu\nhttps:/
+ /hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyom
+ i_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260328@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260328
+DTEND;VALUE=DATE:20260329
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2026年3月28日(土) 六曜は大安\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260331@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260331
+DTEND;VALUE=DATE:20260401
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2026年3月31日(火) 六曜は友引\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260401@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:十死日(巳の日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の巳の日とも重なります。吉日と凶日は別々の
+ 決まりで出るので、同じ日に重なることがあります。\n
+ \n2026年4月1日(水) 六曜は先負\n\n詳しく: https://hakoniwalab.c
+ om/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_med
+ ium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260405@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2026年4月5日(日) 六曜は先勝\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260407@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260407
+DTEND;VALUE=DATE:20260408
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2026年4月7日(火) 六曜は先負\n\n詳
+ しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?u
+ tm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260409@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260409
+DTEND;VALUE=DATE:20260410
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2026年4
+ 月9日(木) 六曜は大安\n\n詳しく: https://hakoniwalab.com/birthda
+ y-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calend
+ ar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260413@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260414
+SUMMARY:不成就日(巳の日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の巳の日とも重な
+ ります。吉日と凶日は別々の決まりで出るので、同じ
+ 日に重なることがあります。\n\nこの日は流財日でもあ
+ ります(お金について避けるとされる日)。\n\n2026年4月13
+ 日(月) 六曜は先負\n\n詳しく: https://hakoniwalab.com/birthday-fo
+ rtune/guide/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campa
+ ign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260417@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2026年4月17日(金) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260419@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260419
+DTEND;VALUE=DATE:20260420
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2026年4月19日(日) 六曜は大安\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260421@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2026年4
+ 月21日(火) 六曜は先勝\n\n詳しく: https://hakoniwalab.com/birthd
+ ay-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calen
+ dar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260425@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260425
+DTEND;VALUE=DATE:20260426
+SUMMARY:不成就日(己巳の日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の己巳の日とも重
+ なります。吉日と凶日は別々の決まりで出るので、同
+ じ日に重なることがあります。\n\nこの日は流財日でも
+ あります(お金について避けるとされる日)。\n\n2026年4月
+ 25日(土) 六曜は大安\n\n詳しく: https://hakoniwalab.com/birthday-
+ fortune/guide/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_cam
+ paign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260501@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2026年5月1日(金) 六曜は大安\n\n詳
+ しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?u
+ tm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260503@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260503
+DTEND;VALUE=DATE:20260504
+SUMMARY:不成就日・十死日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n■十死日\n受死日に次ぐ凶日。
+ 何事にも凶とされ、受死日と違って葬式も避けるとさ
+ れる。\n\n2026年5月3日(日) 憲法記念日 六曜は先勝\n\n詳
+ しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_sourc
+ e=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu\nhttps://hakoniwal
+ ab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm
+ _medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260507@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260507
+DTEND;VALUE=DATE:20260508
+SUMMARY:受死日(巳の日と重なる)
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は吉日の巳の日とも重な
+ ります。吉日と凶日は別々の決まりで出るので、同じ
+ 日に重なることがあります。\n\n2026年5月7日(木) 六曜は
+ 大安\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushib
+ i-jisshibi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojit
+ su
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260511@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260511
+DTEND;VALUE=DATE:20260512
+SUMMARY:不成就日・十死日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n■十死日\n受死日に次ぐ凶日。
+ 何事にも凶とされ、受死日と違って葬式も避けるとさ
+ れる。\n\n2026年5月11日(月) 六曜は先負\n\n詳しく: https://h
+ akoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koyomi_feed&utm
+ _medium=calendar&utm_campaign=kyojitsu\nhttps://hakoniwalab.com/birthday-f
+ ortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calendar&
+ utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260519@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260519
+DTEND;VALUE=DATE:20260520
+SUMMARY:受死日(巳の日と重なる)
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は吉日の巳の日とも重な
+ ります。吉日と凶日は別々の決まりで出るので、同じ
+ 日に重なることがあります。\n\n2026年5月19日(火) 六曜は
+ 赤口\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushib
+ i-jisshibi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojit
+ su
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260520@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260520
+DTEND;VALUE=DATE:20260521
+SUMMARY:不成就日(天赦日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の天赦日とも重な
+ ります。吉日と凶日は別々の決まりで出るので、同じ
+ 日に重なることがあります。\n\n2026年5月20日(水) 六曜は
+ 先勝\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujoju
+ bi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260523@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260524
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2026年5
+ 月23日(土) 六曜は仏滅\n\n詳しく: https://hakoniwalab.com/birthd
+ ay-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calen
+ dar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260528@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260529
+SUMMARY:不成就日(寅の日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の寅の日とも重な
+ ります。吉日と凶日は別々の決まりで出るので、同じ
+ 日に重なることがあります。\n\nこの日は流財日でもあ
+ ります(お金について避けるとされる日)。\n\n2026年5月28
+ 日(木) 六曜は先負\n\n詳しく: https://hakoniwalab.com/birthday-fo
+ rtune/guide/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campa
+ ign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260531@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260531
+DTEND;VALUE=DATE:20260601
+SUMMARY:受死日(巳の日と重なる)
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は吉日の巳の日とも重な
+ ります。吉日と凶日は別々の決まりで出るので、同じ
+ 日に重なることがあります。\n\n2026年5月31日(日) 六曜は
+ 赤口\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushib
+ i-jisshibi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojit
+ su
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260604@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260604
+DTEND;VALUE=DATE:20260605
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2026年6
+ 月4日(木) 六曜は仏滅\n\n詳しく: https://hakoniwalab.com/birthda
+ y-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calend
+ ar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260605@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260606
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2026年6月5日(金) 六曜は大安\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260607@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260607
+DTEND;VALUE=DATE:20260608
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は月破大耗でもあります(
+ お金について避けるとされる日)。\n\n2026年6月7日(日) 六
+ 曜は先勝\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/
+ jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=
+ kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260612@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260613
+SUMMARY:十死日(一粒万倍日・巳の日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の一粒万倍日・巳の日とも重なります。吉日と
+ 凶日は別々の決まりで出るので、同じ日に重なること
+ があります。\n\n2026年6月12日(金) 六曜は赤口\n\n詳しく: 
+ https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_sourc
+ e=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260613@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260613
+DTEND;VALUE=DATE:20260614
+SUMMARY:不成就日(一粒万倍日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の一粒万倍日とも
+ 重なります。吉日と凶日は別々の決まりで出るので、
+ 同じ日に重なることがあります。\n\n2026年6月13日(土) 六
+ 曜は先勝\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/
+ fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260619@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260620
+SUMMARY:不成就日・受死日(甲子の日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n■受死日\n暦の下段に「●」で
+ 書かれたことから黒日とも。最も重い凶日で、病気見
+ 舞い・服薬・旅行を特に避けるとされる(葬式だけは差
+ し支えないとされる)。月に2〜3日。\n\nこの日は吉日の
+ 甲子の日とも重なります。吉日と凶日は別々の決まり
+ で出るので、同じ日に重なることがあります。\n\nこの
+ 日は月破大耗でもあります(お金について避けるとされ
+ る日)。\n\n2026年6月19日(金) 六曜は先負\n\n詳しく: https://
+ hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koyomi_feed&ut
+ m_medium=calendar&utm_campaign=kyojitsu\nhttps://hakoniwalab.com/birthday-
+ fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calendar
+ &utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260624@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+SUMMARY:十死日(一粒万倍日・己巳の日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の一粒万倍日・己巳の日とも重なります。吉日
+ と凶日は別々の決まりで出るので、同じ日に重なるこ
+ とがあります。\n\n2026年6月24日(水) 六曜は友引\n\n詳し
+ く: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_
+ source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260627@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260627
+DTEND;VALUE=DATE:20260628
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2026年6月27日(土) 六曜は大安\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260701@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は月破大耗でもあります(
+ お金について避けるとされる日)。\n\n2026年7月1日(水) 六
+ 曜は先負\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/
+ jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=
+ kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260705@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260705
+DTEND;VALUE=DATE:20260706
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2026年7月5日(日) 六曜は先勝\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260706@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260706
+DTEND;VALUE=DATE:20260707
+SUMMARY:十死日(一粒万倍日・巳の日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の一粒万倍日・巳の日とも重なります。吉日と
+ 凶日は別々の決まりで出るので、同じ日に重なること
+ があります。\n\n2026年7月6日(月) 六曜は友引\n\n詳しく: h
+ ttps://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source
+ =koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260707@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260707
+DTEND;VALUE=DATE:20260708
+SUMMARY:受死日(一粒万倍日と重なる)
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は吉日の一粒万倍日とも
+ 重なります。吉日と凶日は別々の決まりで出るので、
+ 同じ日に重なることがあります。\n\nこの日は流財日・
+ 三隣亡でもあります(お金・建築について避けるとされ
+ る日)。\n\n2026年7月7日(火) 六曜は先負\n\n詳しく: https://h
+ akoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_
+ feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260713@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260713
+DTEND;VALUE=DATE:20260714
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2026年7月13日(月) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260714@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260714
+DTEND;VALUE=DATE:20260715
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は月破大耗でもあります(お金について避けるとされる
+ 日)。\n\n2026年7月14日(火) 六曜は赤口\n\n詳しく: https://hak
+ oniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_fe
+ ed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260719@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:不成就日・受死日(天赦日・一粒万倍日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n■受死日\n暦の下段に「●」で
+ 書かれたことから黒日とも。最も重い凶日で、病気見
+ 舞い・服薬・旅行を特に避けるとされる(葬式だけは差
+ し支えないとされる)。月に2〜3日。\n\nこの日は吉日の
+ 天赦日・一粒万倍日とも重なります。吉日と凶日は別
+ 々の決まりで出るので、同じ日に重なることがありま
+ す。\n\nこの日は流財日・三隣亡でもあります(お金・建
+ 築について避けるとされる日)。\n\n2026年7月19日(日) 六
+ 曜は大安\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/
+ fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+ \nhttps://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_sou
+ rce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260726@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は月破大耗でもあります(お金について避けるとされる
+ 日)。\n\n2026年7月26日(日) 六曜は赤口\n\n詳しく: https://hak
+ oniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_fe
+ ed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260727@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260727
+DTEND;VALUE=DATE:20260728
+SUMMARY:不成就日(寅の日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の寅の日とも重な
+ ります。吉日と凶日は別々の決まりで出るので、同じ
+ 日に重なることがあります。\n\n2026年7月27日(月) 六曜は
+ 先勝\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujoju
+ bi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260731@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260801
+SUMMARY:受死日(一粒万倍日と重なる)
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は吉日の一粒万倍日とも
+ 重なります。吉日と凶日は別々の決まりで出るので、
+ 同じ日に重なることがあります。\n\nこの日は流財日・
+ 三隣亡でもあります(お金・建築について避けるとされ
+ る日)。\n\n2026年7月31日(金) 六曜は大安\n\n詳しく: https://
+ hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi
+ _feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260804@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260804
+DTEND;VALUE=DATE:20260805
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2026年8月4日(火) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260807@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260807
+DTEND;VALUE=DATE:20260808
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2026年8月7日(金) 六曜は赤口\n\n詳
+ しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?u
+ tm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260812@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260813
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2026年8月12日(水) 六曜は大安\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260815@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:不成就日・十死日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n■十死日\n受死日に次ぐ凶日。
+ 何事にも凶とされ、受死日と違って葬式も避けるとさ
+ れる。\n\n2026年8月15日(土) 六曜は先負\n\n詳しく: https://h
+ akoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koyomi_feed&utm
+ _medium=calendar&utm_campaign=kyojitsu\nhttps://hakoniwalab.com/birthday-f
+ ortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calendar&
+ utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260819@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2026年8月19日(水) 六曜は先勝\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260823@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:不成就日(己巳の日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の己巳の日とも重
+ なります。吉日と凶日は別々の決まりで出るので、同
+ じ日に重なることがあります。\n\n2026年8月23日(日) 六曜
+ は大安\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/fuj
+ ojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260827@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2026年8
+ 月27日(木) 六曜は先負\n\n詳しく: https://hakoniwalab.com/birthd
+ ay-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calen
+ dar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260831@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:不成就日・受死日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n■受死日\n暦の下段に「●」で
+ 書かれたことから黒日とも。最も重い凶日で、病気見
+ 舞い・服薬・旅行を特に避けるとされる(葬式だけは差
+ し支えないとされる)。月に2〜3日。\n\n2026年8月31日(月) 
+ 六曜は先勝\n\n詳しく: https://hakoniwalab.com/birthday-fortune/gui
+ de/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyoji
+ tsu\nhttps://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_
+ source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260908@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は流財日でもあります(
+ お金について避けるとされる日)。\n\n2026年9月8日(火) 六
+ 曜は先負\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/
+ fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260912@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2026年9月12日(土) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260916@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:十死日(巳の日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の巳の日とも重なります。吉日と凶日は別々の
+ 決まりで出るので、同じ日に重なることがあります。\n
+ \n2026年9月16日(水) 六曜は先勝\n\n詳しく: https://hakoniwalab.
+ com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_me
+ dium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260918@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2026年9月18日(金) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260920@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は流財日でもあります(
+ お金について避けるとされる日)。\n\n2026年9月20日(日) 
+ 六曜は大安\n\n詳しく: https://hakoniwalab.com/birthday-fortune/gui
+ de/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyoji
+ tsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260928@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:不成就日・十死日(巳の日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n■十死日\n受死日に次ぐ凶日。
+ 何事にも凶とされ、受死日と違って葬式も避けるとさ
+ れる。\n\nこの日は吉日の巳の日とも重なります。吉日
+ と凶日は別々の決まりで出るので、同じ日に重なるこ
+ とがあります。\n\n2026年9月28日(月) 六曜は先勝\n\n詳し
+ く: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=k
+ oyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu\nhttps://hakoniwalab.
+ com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_me
+ dium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20260930@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2026年9月30日(水) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20261006@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2026年10月6日(火) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20261011@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:不成就日(一粒万倍日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の一粒万倍日とも
+ 重なります。吉日と凶日は別々の決まりで出るので、
+ 同じ日に重なることがあります。\n\nこの日は三隣亡で
+ もあります(建築について避けるとされる日)。\n\n2026年1
+ 0月11日(日) 六曜は先負\n\n詳しく: https://hakoniwalab.com/birth
+ day-fortune/guide/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm
+ _campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20261018@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は流財日でもあります(お金について避けるとされる日)
+ 。\n\n2026年10月18日(日) 六曜は仏滅\n\n詳しく: https://hakoni
+ walab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&
+ utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20261019@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:不成就日・受死日(寅の日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n■受死日\n暦の下段に「●」で
+ 書かれたことから黒日とも。最も重い凶日で、病気見
+ 舞い・服薬・旅行を特に避けるとされる(葬式だけは差
+ し支えないとされる)。月に2〜3日。\n\nこの日は吉日の
+ 寅の日とも重なります。吉日と凶日は別々の決まりで
+ 出るので、同じ日に重なることがあります。\n\n2026年10
+ 月19日(月) 六曜は大安\n\n詳しく: https://hakoniwalab.com/birthd
+ ay-fortune/guide/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_
+ campaign=kyojitsu\nhttps://hakoniwalab.com/birthday-fortune/guide/jushibi-
+ jisshibi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20261027@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2026年10月27日(火) 六曜は先勝\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20261030@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は流財日でもあります(お金について避けるとされる日)
+ 。\n\n2026年10月30日(金) 六曜は仏滅\n\n詳しく: https://hakoni
+ walab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&
+ utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20261031@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:受死日(寅の日と重なる)
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は吉日の寅の日とも重な
+ ります。吉日と凶日は別々の決まりで出るので、同じ
+ 日に重なることがあります。\n\n2026年10月31日(土) 六曜
+ は大安\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/jus
+ hibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyo
+ jitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20261104@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:不成就日(一粒万倍日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の一粒万倍日とも
+ 重なります。吉日と凶日は別々の決まりで出るので、
+ 同じ日に重なることがあります。\n\nこの日は三隣亡で
+ もあります(建築について避けるとされる日)。\n\n2026年1
+ 1月4日(水) 六曜は先負\n\n詳しく: https://hakoniwalab.com/birthd
+ ay-fortune/guide/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_
+ campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20261107@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:十死日(一粒万倍日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の一粒万倍日とも重なります。吉日と凶日は別
+ 々の決まりで出るので、同じ日に重なることがありま
+ す。\n\n2026年11月7日(土) 六曜は赤口\n\n詳しく: https://hako
+ niwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_fee
+ d&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20261112@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:不成就日(寅の日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の寅の日とも重な
+ ります。吉日と凶日は別々の決まりで出るので、同じ
+ 日に重なることがあります。\n\n2026年11月12日(木) 六曜
+ は先勝\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/fuj
+ ojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20261118@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2026年11月18日(水) 六曜は先勝\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20261119@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:十死日(一粒万倍日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の一粒万倍日とも重なります。吉日と凶日は別
+ 々の決まりで出るので、同じ日に重なることがありま
+ す。\n\n2026年11月19日(木) 六曜は友引\n\n詳しく: https://hak
+ oniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_fe
+ ed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20261120@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:不成就日(一粒万倍日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の一粒万倍日とも
+ 重なります。吉日と凶日は別々の決まりで出るので、
+ 同じ日に重なることがあります。\n\n2026年11月20日(金) 
+ 六曜は先負\n\n詳しく: https://hakoniwalab.com/birthday-fortune/gui
+ de/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyoji
+ tsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20261128@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2026年11月28日(土) 六曜は大安\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20261130@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2026年11月30日(月) 六曜は先勝\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20261201@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:十死日(一粒万倍日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の一粒万倍日とも重なります。吉日と凶日は別
+ 々の決まりで出るので、同じ日に重なることがありま
+ す。\n\n2026年12月1日(火) 六曜は友引\n\n詳しく: https://hako
+ niwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_fee
+ d&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20261206@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:不成就日(寅の日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の寅の日とも重な
+ ります。吉日と凶日は別々の決まりで出るので、同じ
+ 日に重なることがあります。\n\n2026年12月6日(日) 六曜は
+ 先勝\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujoju
+ bi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20261207@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2026年12月7日(月) 六曜は友引\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20261209@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:十死日(巳の日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の巳の日とも重なります。吉日と凶日は別々の
+ 決まりで出るので、同じ日に重なることがあります。\n
+ \n2026年12月9日(水) 六曜は大安\n\n詳しく: https://hakoniwalab.
+ com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_me
+ dium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20261213@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2026年12月13日(日) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20261219@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2026年12月19日(土) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20261221@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:不成就日・十死日(己巳の日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n■十死日\n受死日に次ぐ凶日。
+ 何事にも凶とされ、受死日と違って葬式も避けるとさ
+ れる。\n\nこの日は吉日の己巳の日とも重なります。吉
+ 日と凶日は別々の決まりで出るので、同じ日に重なる
+ ことがあります。\n\n2026年12月21日(月) 六曜は大安\n\n詳
+ しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_sourc
+ e=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu\nhttps://hakoniwal
+ ab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm
+ _medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20261229@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2026年12月29日(火) 六曜は先勝\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20261231@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2026年12月31日(木) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270102@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:十死日(巳の日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の巳の日とも重なります。吉日と凶日は別々の
+ 決まりで出るので、同じ日に重なることがあります。\n
+ \n2027年1月2日(土) 六曜は大安\n\n詳しく: https://hakoniwalab.c
+ om/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_med
+ ium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270106@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:不成就日・受死日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n■受死日\n暦の下段に「●」で
+ 書かれたことから黒日とも。最も重い凶日で、病気見
+ 舞い・服薬・旅行を特に避けるとされる(葬式だけは差
+ し支えないとされる)。月に2〜3日。\n\n2027年1月6日(水) 
+ 六曜は先負\n\n詳しく: https://hakoniwalab.com/birthday-fortune/gui
+ de/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyoji
+ tsu\nhttps://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_
+ source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270110@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2027年1
+ 月10日(日) 六曜は友引\n\n詳しく: https://hakoniwalab.com/birthd
+ ay-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calen
+ dar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270113@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年1月13日(水) 六曜は大安\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270118@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2027年1月18日(月) 六曜は仏滅\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270121@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:不成就日(一粒万倍日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の一粒万倍日とも
+ 重なります。吉日と凶日は別々の決まりで出るので、
+ 同じ日に重なることがあります。\n\n2027年1月21日(木) 六
+ 曜は先勝\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/
+ fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270122@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2027年1
+ 月22日(金) 六曜は友引\n\n詳しく: https://hakoniwalab.com/birthd
+ ay-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calen
+ dar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270129@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年1月29日(金) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270130@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2027年1月30日(土) 六曜は仏滅\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270203@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2027年2
+ 月3日(水) 六曜は友引\n\n詳しく: https://hakoniwalab.com/birthda
+ y-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calend
+ ar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270206@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年2月6日(土) 六曜は大安\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270209@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年2月9日(火) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270211@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2027年2
+ 月11日(木) 建国記念の日 六曜は大安\n\n詳しく: https://hak
+ oniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_fe
+ ed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270212@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2027年2月12日(金) 六曜は赤口\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270217@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年2月17日(水) 六曜は大安\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270223@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2027年2
+ 月23日(火) 天皇誕生日 六曜は大安\n\n詳しく: https://hakoni
+ walab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&
+ utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270224@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2027年2月24日(水) 六曜は赤口\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270225@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は流財日・三隣亡でもあ
+ ります(お金・建築について避けるとされる日)。\n\n2027
+ 年2月25日(木) 六曜は先勝\n\n詳しく: https://hakoniwalab.com/bi
+ rthday-fortune/guide/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&
+ utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270305@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年3月5日(金) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270309@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年3月9日(火) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270314@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2027年3月14日(日) 六曜は友引\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270315@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:十死日(巳の日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の巳の日とも重なります。吉日と凶日は別々の
+ 決まりで出るので、同じ日に重なることがあります。\n
+ \n2027年3月15日(月) 六曜は先負\n\n詳しく: https://hakoniwalab.
+ com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_me
+ dium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270317@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年3月17日(水) 六曜は大安\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270325@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年3月25日(木) 六曜は先勝\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270326@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2027年3月26日(金) 六曜は友引\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270327@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:十死日(巳の日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の巳の日とも重なります。吉日と凶日は別々の
+ 決まりで出るので、同じ日に重なることがあります。\n
+ \n2027年3月27日(土) 六曜は先負\n\n詳しく: https://hakoniwalab.
+ com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_me
+ dium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270402@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年4月2日(金) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270407@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年4月7日(水) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270414@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2027年4月14日(水) 六曜は仏滅\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270415@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:不成就日(一粒万倍日・甲子の日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の一粒万倍日・甲
+ 子の日とも重なります。吉日と凶日は別々の決まりで
+ 出るので、同じ日に重なることがあります。\n\n2027年4
+ 月15日(木) 六曜は大安\n\n詳しく: https://hakoniwalab.com/birthd
+ ay-fortune/guide/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_
+ campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270416@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2027年4
+ 月16日(金) 六曜は赤口\n\n詳しく: https://hakoniwalab.com/birthd
+ ay-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calen
+ dar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270423@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年4月23日(金) 六曜は先勝\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270426@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2027年4月26日(月) 六曜は仏滅\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270428@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2027年4
+ 月28日(水) 六曜は赤口\n\n詳しく: https://hakoniwalab.com/birthd
+ ay-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calen
+ dar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270501@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年5月1日(土) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270506@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2027年5
+ 月6日(木) 六曜は仏滅\n\n詳しく: https://hakoniwalab.com/birthda
+ y-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calend
+ ar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270509@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年5月9日(日) 六曜は先勝\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270514@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:受死日(巳の日と重なる)
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は吉日の巳の日とも重な
+ ります。吉日と凶日は別々の決まりで出るので、同じ
+ 日に重なることがあります。\n\n2027年5月14日(金) 六曜は
+ 赤口\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushib
+ i-jisshibi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojit
+ su
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270517@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年5月17日(月) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270518@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2027年5
+ 月18日(火) 六曜は仏滅\n\n詳しく: https://hakoniwalab.com/birthd
+ ay-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calen
+ dar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270525@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:不成就日(一粒万倍日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の一粒万倍日とも
+ 重なります。吉日と凶日は別々の決まりで出るので、
+ 同じ日に重なることがあります。\n\n2027年5月25日(火) 六
+ 曜は大安\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/
+ fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270526@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:受死日(巳の日と重なる)
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は吉日の巳の日とも重な
+ ります。吉日と凶日は別々の決まりで出るので、同じ
+ 日に重なることがあります。\n\n2027年5月26日(水) 六曜は
+ 赤口\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushib
+ i-jisshibi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojit
+ su
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270530@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2027年5
+ 月30日(日) 六曜は仏滅\n\n詳しく: https://hakoniwalab.com/birthd
+ ay-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calen
+ dar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270602@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年6月2日(水) 六曜は先勝\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270607@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:十死日(一粒万倍日・巳の日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の一粒万倍日・巳の日とも重なります。吉日と
+ 凶日は別々の決まりで出るので、同じ日に重なること
+ があります。\n\n2027年6月7日(月) 六曜は先勝\n\n詳しく: h
+ ttps://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source
+ =koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270609@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年6月9日(水) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270614@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:受死日(甲子の日と重なる)
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は吉日の甲子の日とも重
+ なります。吉日と凶日は別々の決まりで出るので、同
+ じ日に重なることがあります。\n\nこの日は月破大耗で
+ もあります(お金について避けるとされる日)。\n\n2027年6
+ 月14日(月) 六曜は友引\n\n詳しく: https://hakoniwalab.com/birthd
+ ay-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calen
+ dar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270617@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は流財日でもあります(
+ お金について避けるとされる日)。\n\n2027年6月17日(木) 
+ 六曜は大安\n\n詳しく: https://hakoniwalab.com/birthday-fortune/gui
+ de/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyoji
+ tsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270619@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:十死日(一粒万倍日・己巳の日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の一粒万倍日・己巳の日とも重なります。吉日
+ と凶日は別々の決まりで出るので、同じ日に重なるこ
+ とがあります。\n\n2027年6月19日(土) 六曜は先勝\n\n詳し
+ く: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_
+ source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270625@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年6月25日(金) 六曜は先勝\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270626@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は月破大耗でもあります(
+ お金について避けるとされる日)。\n\n2027年6月26日(土) 
+ 六曜は友引\n\n詳しく: https://hakoniwalab.com/birthday-fortune/gui
+ de/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campai
+ gn=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270701@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:十死日(一粒万倍日・巳の日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の一粒万倍日・巳の日とも重なります。吉日と
+ 凶日は別々の決まりで出るので、同じ日に重なること
+ があります。\n\n2027年7月1日(木) 六曜は先勝\n\n詳しく: h
+ ttps://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source
+ =koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270703@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年7月3日(土) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270709@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:不成就日・十死日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n■十死日\n受死日に次ぐ凶日。
+ 何事にも凶とされ、受死日と違って葬式も避けるとさ
+ れる。\n\nこの日は月破大耗でもあります(お金について
+ 避けるとされる日)。\n\n2027年7月9日(金) 六曜は大安\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu\nhttps://hakoni
+ walab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&
+ utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270714@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:受死日(天赦日・一粒万倍日と重なる)
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は吉日の天赦日・一粒万
+ 倍日とも重なります。吉日と凶日は別々の決まりで出
+ るので、同じ日に重なることがあります。\n\nこの日は
+ 流財日・三隣亡でもあります(お金・建築について避け
+ るとされる日)。\n\n2027年7月14日(水) 六曜は仏滅\n\n詳し
+ く: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_
+ source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270717@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:不成就日(一粒万倍日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の一粒万倍日とも
+ 重なります。吉日と凶日は別々の決まりで出るので、
+ 同じ日に重なることがあります。\n\n2027年7月17日(土) 六
+ 曜は先勝\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/
+ fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270721@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は月破大耗でもあります(お金について避けるとされる
+ 日)。\n\n2027年7月21日(水) 六曜は大安\n\n詳しく: https://hak
+ oniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_fe
+ ed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270725@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:不成就日(巳の日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の巳の日とも重な
+ ります。吉日と凶日は別々の決まりで出るので、同じ
+ 日に重なることがあります。\n\n2027年7月25日(日) 六曜は
+ 先負\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujoju
+ bi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270726@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:受死日(一粒万倍日と重なる)
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は吉日の一粒万倍日とも
+ 重なります。吉日と凶日は別々の決まりで出るので、
+ 同じ日に重なることがあります。\n\nこの日は流財日・
+ 三隣亡でもあります(お金・建築について避けるとされ
+ る日)。\n\n2027年7月26日(月) 六曜は仏滅\n\n詳しく: https://
+ hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi
+ _feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270802@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は月破大耗でもあります(お金について避けるとされる
+ 日)。\n\n2027年8月2日(月) 六曜は先勝\n\n詳しく: https://hako
+ niwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_fee
+ d&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270804@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年8月4日(水) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270807@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:受死日(一粒万倍日と重なる)
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は吉日の一粒万倍日とも
+ 重なります。吉日と凶日は別々の決まりで出るので、
+ 同じ日に重なることがあります。\n\nこの日は流財日・
+ 三隣亡でもあります(お金・建築について避けるとされ
+ る日)。\n\n2027年8月7日(土) 六曜は赤口\n\n詳しく: https://h
+ akoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_
+ feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270810@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2027年8
+ 月10日(火) 六曜は先負\n\n詳しく: https://hakoniwalab.com/birthd
+ ay-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calen
+ dar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270812@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は三隣亡でもあります(
+ 建築について避けるとされる日)。\n\n2027年8月12日(木) 
+ 六曜は大安\n\n詳しく: https://hakoniwalab.com/birthday-fortune/gui
+ de/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyoji
+ tsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270814@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2027年8月14日(土) 六曜は先勝\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270820@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:不成就日(一粒万倍日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の一粒万倍日とも
+ 重なります。吉日と凶日は別々の決まりで出るので、
+ 同じ日に重なることがあります。\n\n2027年8月20日(金) 六
+ 曜は先勝\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/
+ fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270822@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2027年8
+ 月22日(日) 六曜は先負\n\n詳しく: https://hakoniwalab.com/birthd
+ ay-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calen
+ dar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270826@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2027年8月26日(木) 六曜は先勝\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270828@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年8月28日(土) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270902@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年9月2日(木) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270903@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2027年9
+ 月3日(金) 六曜は仏滅\n\n詳しく: https://hakoniwalab.com/birthda
+ y-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calend
+ ar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270907@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2027年9月7日(火) 六曜は友引\n\n詳
+ しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?u
+ tm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270910@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年9月10日(金) 六曜は大安\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270911@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:十死日(巳の日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の巳の日とも重なります。吉日と凶日は別々の
+ 決まりで出るので、同じ日に重なることがあります。\n
+ \n2027年9月11日(土) 六曜は赤口\n\n詳しく: https://hakoniwalab.
+ com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_me
+ dium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270913@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2027年9月13日(月) 六曜は友引\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270918@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年9月18日(土) 六曜は先勝\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270923@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:十死日(巳の日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の巳の日とも重なります。吉日と凶日は別々の
+ 決まりで出るので、同じ日に重なることがあります。\n
+ \n2027年9月23日(木) 秋分の日 六曜は赤口\n\n詳しく: https:/
+ /hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyom
+ i_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270925@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2027年9月25日(土) 六曜は友引\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270926@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:不成就日(天赦日・一粒万倍日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の天赦日・一粒万
+ 倍日とも重なります。吉日と凶日は別々の決まりで出
+ るので、同じ日に重なることがあります。\n\n2027年9月26
+ 日(日) 六曜は先負\n\n詳しく: https://hakoniwalab.com/birthday-fo
+ rtune/guide/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campa
+ ign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20270930@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年9月30日(木) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20271005@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:十死日(巳の日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の巳の日とも重なります。吉日と凶日は別々の
+ 決まりで出るので、同じ日に重なることがあります。\n
+ \n2027年10月5日(火) 六曜は友引\n\n詳しく: https://hakoniwalab.
+ com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_me
+ dium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20271007@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2027年10月7日(木) 六曜は仏滅\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20271008@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年10月8日(金) 六曜は大安\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20271013@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は流財日でもあります(お金について避けるとされる日)
+ 。\n\n2027年10月13日(水) 六曜は仏滅\n\n詳しく: https://hakoni
+ walab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&
+ utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20271014@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:受死日(寅の日と重なる)
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は吉日の寅の日とも重な
+ ります。吉日と凶日は別々の決まりで出るので、同じ
+ 日に重なることがあります。\n\n2027年10月14日(木) 六曜
+ は大安\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/jus
+ hibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyo
+ jitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20271016@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は月破大耗でもあります
+ (お金について避けるとされる日)。\n\n2027年10月16日(土) 
+ 六曜は先勝\n\n詳しく: https://hakoniwalab.com/birthday-fortune/gui
+ de/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyoji
+ tsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20271024@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年10月24日(日) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20271025@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は流財日でもあります(お金について避けるとされる日)
+ 。\n\n2027年10月25日(月) 六曜は仏滅\n\n詳しく: https://hakoni
+ walab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&
+ utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20271026@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:受死日(寅の日と重なる)
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は吉日の寅の日とも重な
+ ります。吉日と凶日は別々の決まりで出るので、同じ
+ 日に重なることがあります。\n\n2027年10月26日(火) 六曜
+ は大安\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/jus
+ hibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyo
+ jitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20271101@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年11月1日(月) 六曜は先勝\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20271106@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は流財日でもあります(お金について避けるとされる日)
+ 。\n\n2027年11月6日(土) 六曜は赤口\n\n詳しく: https://hakoniw
+ alab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&u
+ tm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20271107@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:受死日(寅の日と重なる)
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は吉日の寅の日とも重な
+ ります。吉日と凶日は別々の決まりで出るので、同じ
+ 日に重なることがあります。\n\n2027年11月7日(日) 六曜は
+ 先勝\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushib
+ i-jisshibi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojit
+ su
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20271109@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年11月9日(火) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20271113@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2027年11月13日(土) 六曜は先勝\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20271114@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:十死日(一粒万倍日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の一粒万倍日とも重なります。吉日と凶日は別
+ 々の決まりで出るので、同じ日に重なることがありま
+ す。\n\n2027年11月14日(日) 六曜は友引\n\n詳しく: https://hak
+ oniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_fe
+ ed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20271117@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年11月17日(水) 六曜は大安\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20271125@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:不成就日・受死日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n■受死日\n暦の下段に「●」で
+ 書かれたことから黒日とも。最も重い凶日で、病気見
+ 舞い・服薬・旅行を特に避けるとされる(葬式だけは差
+ し支えないとされる)。月に2〜3日。\n\n2027年11月25日(木)
+  六曜は先勝\n\n詳しく: https://hakoniwalab.com/birthday-fortune/gu
+ ide/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyoj
+ itsu\nhttps://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm
+ _source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20271126@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:十死日(一粒万倍日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の一粒万倍日とも重なります。吉日と凶日は別
+ 々の決まりで出るので、同じ日に重なることがありま
+ す。\n\n2027年11月26日(金) 六曜は友引\n\n詳しく: https://hak
+ oniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_fe
+ ed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20271202@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年12月2日(木) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20271210@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:不成就日(一粒万倍日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の一粒万倍日とも
+ 重なります。吉日と凶日は別々の決まりで出るので、
+ 同じ日に重なることがあります。\n\n2027年12月10日(金) 
+ 六曜は大安\n\n詳しく: https://hakoniwalab.com/birthday-fortune/gui
+ de/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyoji
+ tsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20271214@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2027年12月14日(火) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20271216@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:十死日(己巳の日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の己巳の日とも重なります。吉日と凶日は別々
+ の決まりで出るので、同じ日に重なることがあります
+ 。\n\n2027年12月16日(木) 六曜は大安\n\n詳しく: https://hakoni
+ walab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&
+ utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20271218@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2027年12月18日(土) 六曜は先勝\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20271226@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:不成就日・受死日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n■受死日\n暦の下段に「●」で
+ 書かれたことから黒日とも。最も重い凶日で、病気見
+ 舞い・服薬・旅行を特に避けるとされる(葬式だけは差
+ し支えないとされる)。月に2〜3日。\n\n2027年12月26日(日)
+  六曜は先負\n\n詳しく: https://hakoniwalab.com/birthday-fortune/gu
+ ide/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyoj
+ itsu\nhttps://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm
+ _source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20271228@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:十死日(巳の日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の巳の日とも重なります。吉日と凶日は別々の
+ 決まりで出るので、同じ日に重なることがあります。\n
+ \n2027年12月28日(火) 六曜は赤口\n\n詳しく: https://hakoniwalab
+ .com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_m
+ edium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280102@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280102
+DTEND;VALUE=DATE:20280103
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2028年1月2日(日) 六曜は大安\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280110@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280110
+DTEND;VALUE=DATE:20280111
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は三隣亡でもあります(
+ 建築について避けるとされる日)。\n\n2028年1月10日(月) 
+ 成人の日 六曜は先勝\n\n詳しく: https://hakoniwalab.com/birthda
+ y-fortune/guide/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_c
+ ampaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280113@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280113
+DTEND;VALUE=DATE:20280114
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2028年1月13日(木) 六曜は仏滅\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280117@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280117
+DTEND;VALUE=DATE:20280118
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2028年1
+ 月17日(月) 六曜は友引\n\n詳しく: https://hakoniwalab.com/birthd
+ ay-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calen
+ dar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280118@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280118
+DTEND;VALUE=DATE:20280119
+SUMMARY:不成就日(寅の日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の寅の日とも重な
+ ります。吉日と凶日は別々の決まりで出るので、同じ
+ 日に重なることがあります。\n\n2028年1月18日(火) 六曜は
+ 先負\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujoju
+ bi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280125@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280125
+DTEND;VALUE=DATE:20280126
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2028年1月25日(火) 六曜は仏滅\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280126@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は流財日でもあります(
+ お金について避けるとされる日)。\n\n2028年1月26日(水) 
+ 六曜は大安\n\n詳しく: https://hakoniwalab.com/birthday-fortune/gui
+ de/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyoji
+ tsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280129@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280129
+DTEND;VALUE=DATE:20280130
+SUMMARY:不成就日・十死日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n■十死日\n受死日に次ぐ凶日。
+ 何事にも凶とされ、受死日と違って葬式も避けるとさ
+ れる。\n\n2028年1月29日(土) 六曜は先負\n\n詳しく: https://h
+ akoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koyomi_feed&utm
+ _medium=calendar&utm_campaign=kyojitsu\nhttps://hakoniwalab.com/birthday-f
+ ortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calendar&
+ utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280206@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280206
+DTEND;VALUE=DATE:20280207
+SUMMARY:不成就日・十死日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n■十死日\n受死日に次ぐ凶日。
+ 何事にも凶とされ、受死日と違って葬式も避けるとさ
+ れる。\n\n2028年2月6日(日) 六曜は大安\n\n詳しく: https://ha
+ koniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koyomi_feed&utm_
+ medium=calendar&utm_campaign=kyojitsu\nhttps://hakoniwalab.com/birthday-fo
+ rtune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calendar&u
+ tm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280207@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280207
+DTEND;VALUE=DATE:20280208
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2028年2月7日(月) 六曜は赤口\n\n詳
+ しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?u
+ tm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280214@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280214
+DTEND;VALUE=DATE:20280215
+SUMMARY:不成就日(己巳の日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の己巳の日とも重
+ なります。吉日と凶日は別々の決まりで出るので、同
+ じ日に重なることがあります。\n\n2028年2月14日(月) 六曜
+ は先勝\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/fuj
+ ojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280218@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280218
+DTEND;VALUE=DATE:20280219
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2028年2
+ 月18日(金) 六曜は大安\n\n詳しく: https://hakoniwalab.com/birthd
+ ay-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calen
+ dar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280219@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280219
+DTEND;VALUE=DATE:20280220
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2028年2月19日(土) 六曜は赤口\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280222@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280222
+DTEND;VALUE=DATE:20280223
+SUMMARY:不成就日(一粒万倍日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の一粒万倍日とも
+ 重なります。吉日と凶日は別々の決まりで出るので、
+ 同じ日に重なることがあります。\n\n2028年2月22日(火) 六
+ 曜は先負\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/
+ fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280226@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+SUMMARY:不成就日(巳の日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の巳の日とも重な
+ ります。吉日と凶日は別々の決まりで出るので、同じ
+ 日に重なることがあります。\n\n2028年2月26日(土) 六曜は
+ 先負\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujoju
+ bi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280301@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280301
+DTEND;VALUE=DATE:20280302
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2028年3
+ 月1日(水) 六曜は先勝\n\n詳しく: https://hakoniwalab.com/birthda
+ y-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calend
+ ar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280302@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280302
+DTEND;VALUE=DATE:20280303
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2028年3月2日(木) 六曜は友引\n\n詳
+ しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?u
+ tm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280305@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280305
+DTEND;VALUE=DATE:20280306
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2028年3月5日(日) 六曜は大安\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280308@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280308
+DTEND;VALUE=DATE:20280309
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2028年3月8日(水) 六曜は友引\n\n詳
+ しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?u
+ tm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280309@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280309
+DTEND;VALUE=DATE:20280310
+SUMMARY:十死日(巳の日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の巳の日とも重なります。吉日と凶日は別々の
+ 決まりで出るので、同じ日に重なることがあります。\n
+ \n2028年3月9日(木) 六曜は先負\n\n詳しく: https://hakoniwalab.c
+ om/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_med
+ ium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280313@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280313
+DTEND;VALUE=DATE:20280314
+SUMMARY:不成就日(一粒万倍日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の一粒万倍日とも
+ 重なります。吉日と凶日は別々の決まりで出るので、
+ 同じ日に重なることがあります。\n\nこの日は月破大耗
+ でもあります(お金について避けるとされる日)。\n\n2028
+ 年3月13日(月) 六曜は先勝\n\n詳しく: https://hakoniwalab.com/bi
+ rthday-fortune/guide/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&
+ utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280320@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280320
+DTEND;VALUE=DATE:20280321
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2028年3月20日(月) 春分の日 六曜
+ は友引\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/jus
+ hibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyo
+ jitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280321@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280321
+DTEND;VALUE=DATE:20280322
+SUMMARY:不成就日・十死日(巳の日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n■十死日\n受死日に次ぐ凶日。
+ 何事にも凶とされ、受死日と違って葬式も避けるとさ
+ れる。\n\nこの日は吉日の巳の日とも重なります。吉日
+ と凶日は別々の決まりで出るので、同じ日に重なるこ
+ とがあります。\n\n2028年3月21日(火) 六曜は先負\n\n詳し
+ く: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=k
+ oyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu\nhttps://hakoniwalab.
+ com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_me
+ dium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280326@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280326
+DTEND;VALUE=DATE:20280327
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2028年3月26日(日) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280401@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280401
+DTEND;VALUE=DATE:20280402
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2028年4月1日(土) 六曜は先負\n\n詳
+ しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?u
+ tm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280402@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280402
+DTEND;VALUE=DATE:20280403
+SUMMARY:十死日(巳の日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の巳の日とも重なります。吉日と凶日は別々の
+ 決まりで出るので、同じ日に重なることがあります。\n
+ \n2028年4月2日(日) 六曜は仏滅\n\n詳しく: https://hakoniwalab.c
+ om/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_med
+ ium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280403@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280403
+DTEND;VALUE=DATE:20280404
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2028年4月3日(月) 六曜は大安\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280408@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280408
+DTEND;VALUE=DATE:20280409
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2028年4月8日(土) 六曜は仏滅\n\n詳
+ しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?u
+ tm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280410@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280410
+DTEND;VALUE=DATE:20280411
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2028年4
+ 月10日(月) 六曜は赤口\n\n詳しく: https://hakoniwalab.com/birthd
+ ay-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calen
+ dar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280411@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280411
+DTEND;VALUE=DATE:20280412
+SUMMARY:不成就日(寅の日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の寅の日とも重な
+ ります。吉日と凶日は別々の決まりで出るので、同じ
+ 日に重なることがあります。\n\n2028年4月11日(火) 六曜は
+ 先勝\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujoju
+ bi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280419@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280419
+DTEND;VALUE=DATE:20280420
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は月破大耗でもあります
+ (お金について避けるとされる日)。\n\n2028年4月19日(水) 
+ 六曜は先負\n\n詳しく: https://hakoniwalab.com/birthday-fortune/gui
+ de/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyoji
+ tsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280420@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280420
+DTEND;VALUE=DATE:20280421
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2028年4月20日(木) 六曜は仏滅\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280422@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280422
+DTEND;VALUE=DATE:20280423
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2028年4
+ 月22日(土) 六曜は赤口\n\n詳しく: https://hakoniwalab.com/birthd
+ ay-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calen
+ dar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280428@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280428
+DTEND;VALUE=DATE:20280429
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2028年4月28日(金) 六曜は先勝\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280502@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280502
+DTEND;VALUE=DATE:20280503
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2028年5月2日(火) 六曜は大安\n\n詳
+ しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?u
+ tm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280504@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280504
+DTEND;VALUE=DATE:20280505
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2028年5
+ 月4日(木) みどりの日 六曜は先勝\n\n詳しく: https://hakoniw
+ alab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&u
+ tm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280506@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280506
+DTEND;VALUE=DATE:20280507
+SUMMARY:不成就日(一粒万倍日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の一粒万倍日とも
+ 重なります。吉日と凶日は別々の決まりで出るので、
+ 同じ日に重なることがあります。\n\n2028年5月6日(土) 六
+ 曜は先負\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/
+ fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280508@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280508
+DTEND;VALUE=DATE:20280509
+SUMMARY:受死日(巳の日と重なる)
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は吉日の巳の日とも重な
+ ります。吉日と凶日は別々の決まりで出るので、同じ
+ 日に重なることがあります。\n\n2028年5月8日(月) 六曜は
+ 大安\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushib
+ i-jisshibi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojit
+ su
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280512@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280512
+DTEND;VALUE=DATE:20280513
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2028年5
+ 月12日(金) 六曜は先負\n\n詳しく: https://hakoniwalab.com/birthd
+ ay-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calen
+ dar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280514@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280514
+DTEND;VALUE=DATE:20280515
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は月破大耗・三隣亡でも
+ あります(お金・建築について避けるとされる日)。\n\n20
+ 28年5月14日(日) 六曜は大安\n\n詳しく: https://hakoniwalab.com/
+ birthday-fortune/guide/fujojubi/?utm_source=koyomi_feed&utm_medium=calenda
+ r&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280520@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280520
+DTEND;VALUE=DATE:20280521
+SUMMARY:受死日(巳の日と重なる)
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は吉日の巳の日とも重な
+ ります。吉日と凶日は別々の決まりで出るので、同じ
+ 日に重なることがあります。\n\n2028年5月20日(土) 六曜は
+ 大安\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushib
+ i-jisshibi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojit
+ su
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280522@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280522
+DTEND;VALUE=DATE:20280523
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2028年5月22日(月) 六曜は先勝\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280524@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280524
+DTEND;VALUE=DATE:20280525
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2028年5
+ 月24日(水) 六曜は大安\n\n詳しく: https://hakoniwalab.com/birthd
+ ay-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calen
+ dar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280528@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280528
+DTEND;VALUE=DATE:20280529
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2028年5月28日(日) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280601@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280601
+DTEND;VALUE=DATE:20280602
+SUMMARY:受死日(巳の日と重なる)
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は吉日の巳の日とも重な
+ ります。吉日と凶日は別々の決まりで出るので、同じ
+ 日に重なることがあります。\n\n2028年6月1日(木) 六曜は
+ 先勝\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushib
+ i-jisshibi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojit
+ su
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280605@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280605
+DTEND;VALUE=DATE:20280606
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2028年6月5日(月) 六曜は大安\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280608@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280608
+DTEND;VALUE=DATE:20280609
+SUMMARY:受死日(甲子の日と重なる)
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は吉日の甲子の日とも重
+ なります。吉日と凶日は別々の決まりで出るので、同
+ じ日に重なることがあります。\n\nこの日は月破大耗で
+ もあります(お金について避けるとされる日)。\n\n2028年6
+ 月8日(木) 六曜は友引\n\n詳しく: https://hakoniwalab.com/birthda
+ y-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calend
+ ar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280613@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280613
+DTEND;VALUE=DATE:20280614
+SUMMARY:不成就日・十死日(一粒万倍日・己巳の日と重なる
+ )
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n■十死日\n受死日に次ぐ凶日。
+ 何事にも凶とされ、受死日と違って葬式も避けるとさ
+ れる。\n\nこの日は吉日の一粒万倍日・己巳の日とも重
+ なります。吉日と凶日は別々の決まりで出るので、同
+ じ日に重なることがあります。\n\n2028年6月13日(火) 六曜
+ は先勝\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/fuj
+ ojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu\nh
+ ttps://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source
+ =koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280620@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280620
+DTEND;VALUE=DATE:20280621
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は月破大耗でもあります(
+ お金について避けるとされる日)。\n\n2028年6月20日(火) 
+ 六曜は友引\n\n詳しく: https://hakoniwalab.com/birthday-fortune/gui
+ de/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campai
+ gn=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280621@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280621
+DTEND;VALUE=DATE:20280622
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2028年6月21日(水) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280625@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280625
+DTEND;VALUE=DATE:20280626
+SUMMARY:十死日(一粒万倍日・巳の日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の一粒万倍日・巳の日とも重なります。吉日と
+ 凶日は別々の決まりで出るので、同じ日に重なること
+ があります。\n\n2028年6月25日(日) 六曜は先勝\n\n詳しく: 
+ https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_sourc
+ e=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280627@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280627
+DTEND;VALUE=DATE:20280628
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2028年6月27日(火) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280702@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280702
+DTEND;VALUE=DATE:20280703
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は月破大耗でもあります(
+ お金について避けるとされる日)。\n\n2028年7月2日(日) 六
+ 曜は友引\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/
+ jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=
+ kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280705@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280705
+DTEND;VALUE=DATE:20280706
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は流財日でもあります(
+ お金について避けるとされる日)。\n\n2028年7月5日(水) 六
+ 曜は大安\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/
+ fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280708@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280708
+DTEND;VALUE=DATE:20280709
+SUMMARY:受死日(天赦日・一粒万倍日と重なる)
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は吉日の天赦日・一粒万
+ 倍日とも重なります。吉日と凶日は別々の決まりで出
+ るので、同じ日に重なることがあります。\n\nこの日は
+ 流財日・三隣亡でもあります(お金・建築について避け
+ るとされる日)。\n\n2028年7月8日(土) 六曜は友引\n\n詳し
+ く: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_
+ source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280713@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280713
+DTEND;VALUE=DATE:20280714
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2028年7月13日(木) 六曜は先勝\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280715@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280715
+DTEND;VALUE=DATE:20280716
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は月破大耗でもあります(お金について避けるとされる
+ 日)。\n\n2028年7月15日(土) 六曜は先負\n\n詳しく: https://hak
+ oniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_fe
+ ed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280720@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280720
+DTEND;VALUE=DATE:20280721
+SUMMARY:受死日(一粒万倍日と重なる)
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は吉日の一粒万倍日とも
+ 重なります。吉日と凶日は別々の決まりで出るので、
+ 同じ日に重なることがあります。\n\nこの日は流財日・
+ 三隣亡でもあります(お金・建築について避けるとされ
+ る日)。\n\n2028年7月20日(木) 六曜は友引\n\n詳しく: https://
+ hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi
+ _feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280721@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280721
+DTEND;VALUE=DATE:20280722
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2028年7月21日(金) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280727@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280727
+DTEND;VALUE=DATE:20280728
+SUMMARY:不成就日・十死日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n■十死日\n受死日に次ぐ凶日。
+ 何事にも凶とされ、受死日と違って葬式も避けるとさ
+ れる。\n\nこの日は月破大耗でもあります(お金について
+ 避けるとされる日)。\n\n2028年7月27日(木) 六曜は大安\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu\nhttps://hakoni
+ walab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&
+ utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280801@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280801
+DTEND;VALUE=DATE:20280802
+SUMMARY:受死日(一粒万倍日と重なる)
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は吉日の一粒万倍日とも
+ 重なります。吉日と凶日は別々の決まりで出るので、
+ 同じ日に重なることがあります。\n\nこの日は流財日・
+ 三隣亡でもあります(お金・建築について避けるとされ
+ る日)。\n\n2028年8月1日(火) 六曜は仏滅\n\n詳しく: https://h
+ akoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_
+ feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280804@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280804
+DTEND;VALUE=DATE:20280805
+SUMMARY:不成就日(一粒万倍日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の一粒万倍日とも
+ 重なります。吉日と凶日は別々の決まりで出るので、
+ 同じ日に重なることがあります。\n\n2028年8月4日(金) 六
+ 曜は先勝\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/
+ fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280808@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280808
+DTEND;VALUE=DATE:20280809
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2028年8月8日(火) 六曜は大安\n\n詳
+ しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?u
+ tm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280812@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280812
+DTEND;VALUE=DATE:20280813
+SUMMARY:不成就日(己巳の日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の己巳の日とも重
+ なります。吉日と凶日は別々の決まりで出るので、同
+ じ日に重なることがあります。\n\n2028年8月12日(土) 六曜
+ は先負\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/fuj
+ ojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280816@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280816
+DTEND;VALUE=DATE:20280817
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2028年8
+ 月16日(水) 六曜は先勝\n\n詳しく: https://hakoniwalab.com/birthd
+ ay-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calen
+ dar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280820@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280820
+DTEND;VALUE=DATE:20280821
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2028年8月20日(日) 六曜は先勝\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280822@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280822
+DTEND;VALUE=DATE:20280823
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2028年8月22日(火) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280828@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280828
+DTEND;VALUE=DATE:20280829
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\n2028年8
+ 月28日(月) 六曜は先負\n\n詳しく: https://hakoniwalab.com/birthd
+ ay-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calen
+ dar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280830@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280830
+DTEND;VALUE=DATE:20280831
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は三隣亡でもあります(
+ 建築について避けるとされる日)。\n\n2028年8月30日(水) 
+ 六曜は大安\n\n詳しく: https://hakoniwalab.com/birthday-fortune/gui
+ de/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyoji
+ tsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280901@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280901
+DTEND;VALUE=DATE:20280902
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2028年9月1日(金) 六曜は先勝\n\n詳
+ しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?u
+ tm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280907@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280907
+DTEND;VALUE=DATE:20280908
+SUMMARY:不成就日・受死日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n■受死日\n暦の下段に「●」で
+ 書かれたことから黒日とも。最も重い凶日で、病気見
+ 舞い・服薬・旅行を特に避けるとされる(葬式だけは差
+ し支えないとされる)。月に2〜3日。\n\n2028年9月7日(木) 
+ 六曜は先勝\n\n詳しく: https://hakoniwalab.com/birthday-fortune/gui
+ de/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyoji
+ tsu\nhttps://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_
+ source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280915@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280915
+DTEND;VALUE=DATE:20280916
+SUMMARY:不成就日(一粒万倍日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の一粒万倍日とも
+ 重なります。吉日と凶日は別々の決まりで出るので、
+ 同じ日に重なることがあります。\n\nこの日は月破大耗
+ でもあります(お金について避けるとされる日)。\n\n2028
+ 年9月15日(金) 六曜は先負\n\n詳しく: https://hakoniwalab.com/bi
+ rthday-fortune/guide/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&
+ utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280917@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280917
+DTEND;VALUE=DATE:20280918
+SUMMARY:十死日(巳の日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の巳の日とも重なります。吉日と凶日は別々の
+ 決まりで出るので、同じ日に重なることがあります。\n
+ \n2028年9月17日(日) 六曜は大安\n\n詳しく: https://hakoniwalab.
+ com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_me
+ dium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280919@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280919
+DTEND;VALUE=DATE:20280920
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2028年9月19日(火) 六曜は友引\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280920@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280920
+DTEND;VALUE=DATE:20280921
+SUMMARY:不成就日(天赦日・一粒万倍日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の天赦日・一粒万
+ 倍日とも重なります。吉日と凶日は別々の決まりで出
+ るので、同じ日に重なることがあります。\n\n2028年9月20
+ 日(水) 六曜は先負\n\n詳しく: https://hakoniwalab.com/birthday-fo
+ rtune/guide/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campa
+ ign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280928@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280928
+DTEND;VALUE=DATE:20280929
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2028年9月28日(木) 六曜は大安\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20280929@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20280929
+DTEND;VALUE=DATE:20280930
+SUMMARY:十死日(巳の日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の巳の日とも重なります。吉日と凶日は別々の
+ 決まりで出るので、同じ日に重なることがあります。\n
+ \n2028年9月29日(金) 六曜は赤口\n\n詳しく: https://hakoniwalab.
+ com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_me
+ dium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20281001@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20281001
+DTEND;VALUE=DATE:20281002
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2028年10月1日(日) 六曜は友引\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20281006@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20281006
+DTEND;VALUE=DATE:20281007
+SUMMARY:不成就日(甲子の日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の甲子の日とも重
+ なります。吉日と凶日は別々の決まりで出るので、同
+ じ日に重なることがあります。\n\n2028年10月6日(金) 六曜
+ は先勝\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/fuj
+ ojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20281008@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20281008
+DTEND;VALUE=DATE:20281009
+SUMMARY:受死日(寅の日と重なる)
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は吉日の寅の日とも重な
+ ります。吉日と凶日は別々の決まりで出るので、同じ
+ 日に重なることがあります。\n\n2028年10月8日(日) 六曜は
+ 先負\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushib
+ i-jisshibi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojit
+ su
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20281014@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20281014
+DTEND;VALUE=DATE:20281015
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2028年10月14日(土) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20281018@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20281018
+DTEND;VALUE=DATE:20281019
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2028年10月18日(水) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20281019@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20281019
+DTEND;VALUE=DATE:20281020
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は流財日でもあります(お金について避けるとされる日)
+ 。\n\n2028年10月19日(木) 六曜は仏滅\n\n詳しく: https://hakoni
+ walab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&
+ utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20281020@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20281020
+DTEND;VALUE=DATE:20281021
+SUMMARY:受死日(寅の日と重なる)
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は吉日の寅の日とも重な
+ ります。吉日と凶日は別々の決まりで出るので、同じ
+ 日に重なることがあります。\n\n2028年10月20日(金) 六曜
+ は大安\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/jus
+ hibi-jisshibi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyo
+ jitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20281026@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20281026
+DTEND;VALUE=DATE:20281027
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2028年10月26日(木) 六曜は大安\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20281031@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20281031
+DTEND;VALUE=DATE:20281101
+SUMMARY:十死日
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は流財日でもあります(お金について避けるとされる日)
+ 。\n\n2028年10月31日(火) 六曜は仏滅\n\n詳しく: https://hakoni
+ walab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&
+ utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20281101@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20281101
+DTEND;VALUE=DATE:20281102
+SUMMARY:受死日(寅の日と重なる)
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\nこの日は吉日の寅の日とも重な
+ ります。吉日と凶日は別々の決まりで出るので、同じ
+ 日に重なることがあります。\n\n2028年11月1日(水) 六曜は
+ 大安\n\n詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushib
+ i-jisshibi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojit
+ su
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20281103@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20281103
+DTEND;VALUE=DATE:20281104
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は月破大耗でもあります
+ (お金について避けるとされる日)。\n\n2028年11月3日(金) 
+ 文化の日 六曜は先勝\n\n詳しく: https://hakoniwalab.com/birthda
+ y-fortune/guide/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_c
+ ampaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20281107@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20281107
+DTEND;VALUE=DATE:20281108
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2028年11月7日(火) 六曜は大安\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20281108@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20281108
+DTEND;VALUE=DATE:20281109
+SUMMARY:十死日(一粒万倍日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の一粒万倍日とも重なります。吉日と凶日は別
+ 々の決まりで出るので、同じ日に重なることがありま
+ す。\n\n2028年11月8日(水) 六曜は赤口\n\n詳しく: https://hako
+ niwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_fee
+ d&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20281111@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20281111
+DTEND;VALUE=DATE:20281112
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2028年11月11日(土) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20281119@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20281119
+DTEND;VALUE=DATE:20281120
+SUMMARY:不成就日・受死日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n■受死日\n暦の下段に「●」で
+ 書かれたことから黒日とも。最も重い凶日で、病気見
+ 舞い・服薬・旅行を特に避けるとされる(葬式だけは差
+ し支えないとされる)。月に2〜3日。\n\n2028年11月19日(日)
+  六曜は先勝\n\n詳しく: https://hakoniwalab.com/birthday-fortune/gu
+ ide/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyoj
+ itsu\nhttps://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm
+ _source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20281120@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20281120
+DTEND;VALUE=DATE:20281121
+SUMMARY:十死日(一粒万倍日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の一粒万倍日とも重なります。吉日と凶日は別
+ 々の決まりで出るので、同じ日に重なることがありま
+ す。\n\n2028年11月20日(月) 六曜は友引\n\n詳しく: https://hak
+ oniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_fe
+ ed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20281127@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20281127
+DTEND;VALUE=DATE:20281128
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2028年11月27日(月) 六曜は先負\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20281201@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20281201
+DTEND;VALUE=DATE:20281202
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2028年12月1日(金) 六曜は先勝\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20281202@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20281202
+DTEND;VALUE=DATE:20281203
+SUMMARY:十死日(一粒万倍日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の一粒万倍日とも重なります。吉日と凶日は別
+ 々の決まりで出るので、同じ日に重なることがありま
+ す。\n\n2028年12月2日(土) 六曜は友引\n\n詳しく: https://hako
+ niwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_fee
+ d&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20281205@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20281205
+DTEND;VALUE=DATE:20281206
+SUMMARY:不成就日(天赦日・甲子の日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の天赦日・甲子の
+ 日とも重なります。吉日と凶日は別々の決まりで出る
+ ので、同じ日に重なることがあります。\n\n2028年12月5日
+ (火) 六曜は大安\n\n詳しく: https://hakoniwalab.com/birthday-fortu
+ ne/guide/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign
+ =kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20281208@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20281208
+DTEND;VALUE=DATE:20281209
+SUMMARY:受死日
+DESCRIPTION:■受死日\n暦の下段に「●」で書かれたことか
+ ら黒日とも。最も重い凶日で、病気見舞い・服薬・旅
+ 行を特に避けるとされる(葬式だけは差し支えないとさ
+ れる)。月に2〜3日。\n\n2028年12月8日(金) 六曜は友引\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi
+ /?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20281210@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20281210
+DTEND;VALUE=DATE:20281211
+SUMMARY:十死日(己巳の日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の己巳の日とも重なります。吉日と凶日は別々
+ の決まりで出るので、同じ日に重なることがあります
+ 。\n\n2028年12月10日(日) 六曜は仏滅\n\n詳しく: https://hakoni
+ walab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&
+ utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20281213@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20281213
+DTEND;VALUE=DATE:20281214
+SUMMARY:不成就日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n2028年12月13日(水) 六曜は先勝\n\n
+ 詳しく: https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20281220@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20281220
+DTEND;VALUE=DATE:20281221
+SUMMARY:不成就日・受死日
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\n■受死日\n暦の下段に「●」で
+ 書かれたことから黒日とも。最も重い凶日で、病気見
+ 舞い・服薬・旅行を特に避けるとされる(葬式だけは差
+ し支えないとされる)。月に2〜3日。\n\n2028年12月20日(水)
+  六曜は先負\n\n詳しく: https://hakoniwalab.com/birthday-fortune/gu
+ ide/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyoj
+ itsu\nhttps://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm
+ _source=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20281222@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20281222
+DTEND;VALUE=DATE:20281223
+SUMMARY:十死日(巳の日と重なる)
+DESCRIPTION:■十死日\n受死日に次ぐ凶日。何事にも凶とさ
+ れ、受死日と違って葬式も避けるとされる。\n\nこの日
+ は吉日の巳の日とも重なります。吉日と凶日は別々の
+ 決まりで出るので、同じ日に重なることがあります。\n
+ \n2028年12月22日(金) 六曜は大安\n\n詳しく: https://hakoniwalab
+ .com/birthday-fortune/guide/jushibi-jisshibi/?utm_source=koyomi_feed&utm_m
+ edium=calendar&utm_campaign=kyojitsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/jushibi-jisshibi/?utm_so
+ urce=koyomi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyojitsu-20281228@hakoniwalab.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20281228
+DTEND;VALUE=DATE:20281229
+SUMMARY:不成就日(一粒万倍日と重なる)
+DESCRIPTION:■不成就日\n何を始めても成就しないとされる
+ 凶日。月に4回ほど。\n\nこの日は吉日の一粒万倍日とも
+ 重なります。吉日と凶日は別々の決まりで出るので、
+ 同じ日に重なることがあります。\n\n2028年12月28日(木) 
+ 六曜は大安\n\n詳しく: https://hakoniwalab.com/birthday-fortune/gui
+ de/fujojubi/?utm_source=koyomi_feed&utm_medium=calendar&utm_campaign=kyoji
+ tsu
+URL:https://hakoniwalab.com/birthday-fortune/guide/fujojubi/?utm_source=koy
+ omi_feed&utm_medium=calendar&utm_campaign=kyojitsu
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
