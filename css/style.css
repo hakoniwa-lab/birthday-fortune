@@ -1287,3 +1287,17 @@ html, body {
 /* 入力欄の文字は16px以上にする。iPhoneのSafariは16px未満の欄を押すと画面を拡大し、
    戻すには指で縮める必要がある(2026-12-11。それまで年月日の選択欄などは15.2px) */
 :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="button"]):not([type="submit"]), select, textarea) { font-size: max(16px, 1rem); }
+
+/* 「◯◯はいつ？」の記事の冒頭の「次の◯◯は◯月◯日 あと◯日」(2026-12-11)。日付は JS が開いた日から出し、
+   HTML には年の一覧への近道だけがある(生成元 tools/koyomi-articles/article_kit.py の next_box) */
+.next-day { margin: 0 0 16px; padding: 12px 16px; background: var(--color-surface); border: 1px solid var(--color-border); border-left: 4px solid var(--color-primary); border-radius: 10px; }
+.next-day p { margin: 0; }
+.next-day__dates { margin-bottom: 8px; }
+.next-day__main { font-size: 1rem; line-height: 1.6; }
+.next-day__main + .next-day__main { margin-top: 2px; }
+.next-day__main strong { font-size: 1.12rem; }
+.next-day__label { display: block; font-size: 0.82rem; color: var(--color-text-muted); }
+.next-day__in { display: inline-block; margin-left: 8px; padding: 0 8px; border-radius: 999px; background: var(--color-badge-bg); color: var(--color-badge-text); font-size: 0.8rem; white-space: nowrap; vertical-align: 1px; }
+.next-day__sub { font-size: 0.88rem; color: var(--color-text-muted); }
+.next-day__jump { font-size: 0.9rem; }
+h2[id$="-list"] { scroll-margin-top: 16px; }
