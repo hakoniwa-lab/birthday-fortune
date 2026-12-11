@@ -82,19 +82,33 @@
 
     <!-- result screen -->
     <section id="screen-result" class="screen" data-screen="result" hidden>
+      <!-- 結果の目次(2026-12-12)。結果はスマホで34画面あり、題名の4つ(西洋占星術・四柱推命・宿曜・マヤ暦)は12〜18画面目にあった。動かすのは js/app.js -->
+      <nav class="result-toc" aria-label="結果の目次">
+        <p class="result-toc__label">結果の目次(すぐ下は数秘術・九星気学・干支)</p>
+        <ul class="result-toc__list">
+          <li><a class="is-main" href="#r-western">西洋占星術</a></li>
+          <li><a class="is-main" href="#r-sanmei">四柱推命</a></li>
+          <li><a class="is-main" href="#r-sukuyo">宿曜</a></li>
+          <li><a class="is-main" href="#r-maya">マヤ暦</a></li>
+          <li><a href="#r-daily">今日の運勢</a></li>
+          <li><a href="#r-flow">運勢の流れ</a></li>
+          <li><a href="#r-yaku">厄年・年祝い</a></li>
+          <li><a href="#r-world">世界の暦</a></li>
+        </ul>
+      </nav>
       <div class="card card--intro card--profile" id="result-body"></div>
 
-      <div class="card card--daily">
+      <div class="card card--daily" id="r-daily">
         <h2 class="card__title">今日の運勢</h2>
         <div id="daily-body"></div>
       </div>
 
-      <div class="card card--chart">
+      <div class="card card--chart" id="r-flow">
         <h2 class="card__title">運勢の流れ — 今年・今月・吉方位</h2>
         <div id="flow-body"></div>
       </div>
 
-      <div class="card card--chart">
+      <div class="card card--chart" id="r-yaku">
         <h2 class="card__title">厄年と年祝い</h2>
         <div id="yaku-body"></div>
       </div>
@@ -104,27 +118,27 @@
         <div id="offer-body"></div>
       </div>
 
-      <div class="card card--chart">
+      <div class="card card--chart" id="r-western">
         <h2 class="card__title">西洋占星術 — 出生図</h2>
         <div id="western-body"></div>
       </div>
 
-      <div class="card card--chart">
+      <div class="card card--chart" id="r-sanmei">
         <h2 class="card__title">四柱推命 — 命式</h2>
         <div id="sanmei-body"></div>
       </div>
 
-      <div class="card card--chart">
+      <div class="card card--chart" id="r-sukuyo">
         <h2 class="card__title">宿曜占星術 — 本命宿</h2>
         <div id="sukuyo-body"></div>
       </div>
 
-      <div class="card card--chart">
+      <div class="card card--chart" id="r-maya">
         <h2 class="card__title">マヤ暦 — KINと紋章</h2>
         <div id="maya-body"></div>
       </div>
 
-      <div class="card card--chart">
+      <div class="card card--chart" id="r-world">
         <h2 class="card__title">世界の暦での誕生日</h2>
         <div id="world-body"></div>
       </div>

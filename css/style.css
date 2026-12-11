@@ -1301,3 +1301,11 @@ html, body {
 .next-day__sub { font-size: 0.88rem; color: var(--color-text-muted); }
 .next-day__jump { font-size: 0.9rem; }
 h2[id$="-list"] { scroll-margin-top: 16px; }
+
+/* 生まれ日診断の結果の目次(2026-12-12)。結果はスマホで34画面あり、題名の4つは12〜18画面目にあった */
+.result-toc { margin: 0 0 16px; padding: 12px 14px; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 10px; }
+.result-toc__label { margin: 0 0 8px; font-size: 0.82rem; color: var(--color-text-muted); }
+.result-toc__list { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.result-toc__list a { display: inline-block; padding: 6px 10px; border: 1px solid var(--color-border); border-radius: 999px; background: var(--color-bg); color: var(--color-text); font-size: 0.85rem; line-height: 1.5; text-decoration: none; }
+.result-toc__list a.is-main { border-color: var(--color-primary); background: color-mix(in srgb, var(--color-primary) 10%, var(--color-surface)); font-weight: 700; }
+#screen-result > .card[id] { scroll-margin-top: 12px; }

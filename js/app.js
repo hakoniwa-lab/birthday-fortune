@@ -1018,3 +1018,15 @@ if (saved) {
   if (saved.pref !== null && saved.pref !== undefined) selPref.value = String(saved.pref);
   render(saved);
 }
+
+// 結果の目次(2026-12-12)。押した結果の所まで動かす。URL に # を付けないのは、
+// 戻るボタンが目次の行き来に使われて、ページから出にくくならないようにするため。
+// なめらかに動かさず一気に飛ぶ(マヤ暦までは約14,000px。なめらかだと時間がかかり、途中で指が触れると止まる)
+document.querySelector(".result-toc").addEventListener("click", (e) => {
+  const a = e.target.closest('a[href^="#"]');
+  if (!a) return;
+  const el = document.getElementById(a.getAttribute("href").slice(1));
+  if (!el) return;
+  e.preventDefault();
+  el.scrollIntoView({ block: "start" });
+});
