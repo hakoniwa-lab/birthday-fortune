@@ -1009,6 +1009,19 @@ html, body {
 .spec.spec--wrap { min-width: 0; }
 .spec.spec--wrap td, .spec.spec--wrap thead th { white-space: normal; }
 .spec .nw { white-space: nowrap; }
+/* 折り返し方を自分で決めている表(spec--wrap・spec--kisu)のほかは、上の「1行に固定」と最小幅360pxを打ち消す。
+   固定したままだと長い文の列まで1行になり、余った幅もその列に回るので、スマホでは結論の列
+   (月破大耗の「お祀りなど」、受死日の「十死日」など)が画面の外に出ていた(2026-12-11 に変更)。
+   折り返す位置: Chrome系は文節(auto-phrase)、Safari など対応していないブラウザは keep-all
+   (「・」「、」や括弧の前後と空白だけ。語の途中では切らない)。
+   代わりに、狭い画面では「23日(金)」が「23日」と「(金)」の間で折れることがある。
+   直すなら日付を <span class="nw"> で囲む(生成元の table() 側) */
+.spec:not(.spec--wrap):not(.spec--kisu) { min-width: 0; }
+.spec:not(.spec--wrap):not(.spec--kisu) th,
+.spec:not(.spec--wrap):not(.spec--kisu) td { white-space: normal; word-break: keep-all; word-break: auto-phrase; text-wrap: pretty; }
+@media (max-width: 480px) {
+  .spec:not(.spec--wrap):not(.spec--kisu) th, .spec:not(.spec--wrap):not(.spec--kisu) td { padding-right: 6px; }
+}
 /* 天中殺の早見表(基数表): 年×12か月の数字の表。10年ずつ開いて見る */
 .spec.spec--kisu { min-width: 0; font-size: 0.78rem; }
 .spec.spec--kisu th, .spec.spec--kisu td { padding: 6px 2px; text-align: center; font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -1270,3 +1283,7 @@ html, body {
 
 /* 日の詳細のメモから記事・用語一覧へのリンク(2026-10-30) */
 .detail__more { white-space: nowrap; font-size: 0.9em; }
+
+/* 入力欄の文字は16px以上にする。iPhoneのSafariは16px未満の欄を押すと画面を拡大し、
+   戻すには指で縮める必要がある(2026-12-11。それまで年月日の選択欄などは15.2px) */
+:is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="button"]):not([type="submit"]), select, textarea) { font-size: max(16px, 1rem); }

@@ -732,7 +732,10 @@ document.addEventListener("click", (e) => {
   const el = e.target.closest(".calcell[data-d], .daychip[data-d]");
   if (!el) return;
   select(Number(el.dataset.d));
-  if (el.classList.contains("daychip")) {
+  // カレンダーのマスを押したときは、説明が画面の下に隠れているときだけ動かす。
+  // スマホでは説明がカレンダーの下(画面の外)に出るので、動かさないと押しても何も起きないように見えた(2026-12-11)
+  const belowFold = detail.getBoundingClientRect().top > window.innerHeight - 80;
+  if (el.classList.contains("daychip") || belowFold) {
     detail.scrollIntoView({ behavior: "smooth", block: "nearest" });
   }
 });
