@@ -26,6 +26,8 @@ const detailBody = document.getElementById("detail-body");
 const goodList = document.getElementById("goodlist");
 const listTitle = document.getElementById("list-title");
 const meNote = document.getElementById("me-note");
+// 凡例の「栄 あなたの吉日」。生年月日が無いと意味が分からないので、印を出すときだけ見せる(2026-12-12)
+const legendMe = document.getElementById("legend-me");
 const searchForm = document.getElementById("search-form");
 const searchResult = document.getElementById("search-result");
 
@@ -103,6 +105,28 @@ function renderMeNote() {
     setMe.checked = false;
     setMe.disabled = true;
   }
+}
+
+/* その日の年齢。満年齢は誕生日に、数え年は元日に1つ増える。生まれる前の日は null。
+ * 2月29日生まれは、うるう年でない年は3月1日に満年齢が増える(ageAt の数え方)。
+ * lived は生まれた日を0日とする経過日数で、生まれ日診断の「生まれてからの日数」と同じ数。 */
+function ageOnDay(b, y, m, d) {
+  const lived = jdn(y, m, d) - jdn(b.y, b.m, b.d);
+  if (lived < 0) return null;
+  const man = ageAt(b.y, b.m, b.d, new Date(y, m - 1, d));
+  const kazoe = kazoeAge(b.y, y);
+  const turns = [];
+  if (lived === 0) {
+    turns.push("あなたが生まれた日です。");
+  } else {
+    if (man > ageAt(b.y, b.m, b.d, new Date(y, m - 1, d - 1))) {
+      turns.push(m === b.m && d === b.d
+        ? `誕生日です。この日で満${man}歳。`
+        : `2月29日生まれなので、うるう年でない年はこの日で満${man}歳と数えます。`);
+    }
+    if (m === 1 && d === 1) turns.push(`元日なので、数え年はこの日から${kazoe}歳。`);
+  }
+  return { man, kazoe, lived, turn: turns.join("") };
 }
 
 /* ---------- 日ごとの追加の計算 ---------- */
@@ -183,6 +207,7 @@ function meMark(mine) {
 /* ---------- カレンダーを描く ---------- */
 
 function render() {
+  if (legendMe) legendMe.hidden = !(setMe.checked && me); // 公開直後に古いHTMLと組み合わさっても止まらないように
   days = monthDays(viewY, viewM);
   calTitle.textContent = `${viewY}年${viewM}月`;
 
@@ -342,6 +367,11 @@ function select(d) {
 
   /* あなたにとってのこの日 */
   let meHtml = "";
+  const age = setMe.checked && me ? ageOnDay(me, k.y, k.m, k.d) : null;
+  if (age) {
+    meHtml += `<p class="detail__me-line"><span>年齢</span><b>満${age.man}歳・数え${age.kazoe}歳 <span>生まれてから${age.lived.toLocaleString("ja-JP")}日</span></b></p>`;
+    if (age.turn) meHtml += `<p class="detail__memo">${age.turn}</p>`;
+  }
   if (setMe.checked && k.mine) {
     const m = k.mine;
     const lines = [
@@ -354,9 +384,12 @@ function select(d) {
       lines.push(`<p class="detail__me-line"><span>マヤ暦</span><b>あなたの${escapeHtml(me.glyph)}から見て${escapeHtml(m.glyphRel)}の紋章の日</b></p>`);
       lines.push(`<p class="detail__memo">${escapeHtml(MAYA_GLYPH_REL_TEXT[m.glyphRel])}</p>`);
     }
+    meHtml += lines.join("");
+  }
+  if (meHtml) {
     meHtml = `<div class="detail__me">
       <p class="detail__me-title">あなたにとってのこの日</p>
-      ${lines.join("")}
+      ${meHtml}
     </div>`;
   }
 

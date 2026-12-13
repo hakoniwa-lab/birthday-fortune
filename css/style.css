@@ -1309,3 +1309,13 @@ h2[id$="-list"] { scroll-margin-top: 16px; }
 .result-toc__list a { display: inline-block; padding: 6px 10px; border: 1px solid var(--color-border); border-radius: 999px; background: var(--color-bg); color: var(--color-text); font-size: 0.85rem; line-height: 1.5; text-decoration: none; }
 .result-toc__list a.is-main { border-color: var(--color-primary); background: color-mix(in srgb, var(--color-primary) 10%, var(--color-surface)); font-weight: 700; }
 #screen-result > .card[id] { scroll-margin-top: 12px; }
+
+/* スマホでの見直しの6〜9(2026-12-12、output/site-review/2026-12-11.md) */
+/* 6 吉日カレンダーの凡例に、マスに出る略語と月の形の説明 */
+.callegend__marks { display: block; margin-top: 2px; line-height: 1.7; word-break: keep-all; overflow-wrap: anywhere; }
+/* 7 見出しとパンくずを語の途中で折らない(「解／説」など)。折れる所が無い長い語だけ、最後の手段で任意の位置で折る */
+.crumb, .art-title, .card--article h2, .card--article h3 { word-break: keep-all; word-break: auto-phrase; overflow-wrap: anywhere; }
+/* 8 パンくずのリンクを押しやすく(高さ18px→約30px) */
+.crumb a { display: inline-block; padding: 6px 0; }
+/* 9 見出しの下の「ほかの道具の一覧」を、ほかのリンクと同じ色に(既定の青だった) */
+.app-header__lead a { color: var(--color-primary); }

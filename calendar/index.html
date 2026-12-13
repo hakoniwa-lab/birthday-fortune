@@ -52,7 +52,9 @@
         <span class="chip chip--best">最強</span>天赦日＋一粒万倍日
         <span class="chip chip--good">吉</span>吉日
         <span class="chip chip--bad">凶</span>凶日
-        <span class="chip chip--me">栄</span>あなたの吉日
+        <span id="legend-me" hidden><span class="chip chip--me">栄</span>あなたの吉日</span>
+        <span class="callegend__marks">マスの字: 一粒＝一粒万倍日、天赦＝天赦日、寅・巳・己巳・甲子＝その日、不成就・三隣亡＝凶日</span>
+        <span class="callegend__marks">月の形: ●新月 ◐上弦 ○満月 ◑下弦</span>
         <a class="callegend__link" href="glossary/">用語の意味を見る →</a>
         <a class="callegend__link" href="koudoku/">スマホのカレンダーに入れる →</a>
       </p>
@@ -278,6 +280,7 @@
         <li><strong>K</strong> — マヤ暦で、その日のKINがあなたのKINと同じ日(260日に一度)</li>
         <li><strong>紋</strong> — その日の紋章があなたの紋章と同じ日(20日に一度)</li>
       </ul>
+      <p>日を押すと、<strong>その日の満年齢と数え年</strong>、生まれてからの日数も出ます。満年齢は誕生日に、数え年は元日に1つ増えます(生まれた年が数え1歳)。厄年は数え年で見る寺社が多いので、先の年の日取りを見るときの目安にしてください。</p>
       <p>生年月日はこの端末の中にだけ保存され、外部には送られません。<strong>一般の吉日とあなたの吉日が重なる日</strong>を探したいときは、「条件で日を探す」で「あなたの吉日だけ」を選んでください。</p>
 
       <h3>条件で日を探す</h3>
@@ -520,6 +523,7 @@
 <script src="../js/season72.js"></script>
 <script src="../js/sukuyo.js"></script>
 <script src="../js/maya.js"></script>
+<script src="../js/yakudoshi.js"></script>
 <script src="../js/calendar.js"></script>
 </body>
 </html>
