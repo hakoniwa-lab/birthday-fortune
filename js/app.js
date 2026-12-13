@@ -21,6 +21,7 @@ const selPref = document.getElementById("pref");
 const introSection = document.getElementById("screen-intro");
 const resultSection = document.getElementById("screen-result");
 const resultBody = document.getElementById("result-body");
+const resultAge = document.getElementById("result-age");
 const dailyBody = document.getElementById("daily-body");
 const flowBody = document.getElementById("flow-body");
 const westernBody = document.getElementById("western-body");
@@ -137,6 +138,25 @@ function buildMamoriHtml(p) {
       </div>`;
 }
 
+/* 生まれてからの日数(生まれた日を0日とする)と、次の誕生日までの日数。2月29日生まれは、うるう年でない年は3月1日 */
+function lifeDays(p, today) {
+  const ty = today.getFullYear();
+  const t = jdn(ty, today.getMonth() + 1, today.getDate());
+  const born = jdn(p.y, p.m, p.d);
+  let next = jdn(ty, p.m, p.d);
+  if (next < t) next = jdn(ty + 1, p.m, p.d);
+  return { born, lived: t - born, toBd: next - t };
+}
+
+/* 結果のいちばん上。満年齢・数え年・日数をまとめて出す(2026-12-13) */
+function buildAgeHtml(p, today) {
+  const { lived, toBd } = lifeDays(p, today);
+  return `
+    <p class="result-age__birth">${escapeHtml(fmtDate(p.y, p.m, p.d))}生まれ</p>
+    <p class="result-age__main">満${p.age}歳・数え${kazoeAge(p.y, today.getFullYear())}歳</p>
+    <p class="result-age__sub"><span>生まれてから${lived.toLocaleString("ja-JP")}日</span> <span>${toBd === 0 ? "今日は誕生日です" : `次の誕生日まであと${toBd}日`}</span></p>`;
+}
+
 function buildProfileHtml(p) {
   const num = NUMEROLOGY[p.lifePath];
   const ks = KYUSEI[p.honmeisei];
@@ -155,7 +175,7 @@ function buildProfileHtml(p) {
 
   return `
     <div class="result-headline">
-      <p class="result-headline__label">${escapeHtml(fmtDate(p.y, p.m, p.d))}生まれ(${p.age}歳)の</p>
+      <p class="result-headline__label">あなたの</p>
       <p class="result-headline__value">ライフパスナンバー ${p.lifePath}</p>
       <p class="result-headline__sub">「${escapeHtml(num.key)}」</p>
     </div>
@@ -457,7 +477,6 @@ function buildDayHouiHtml(L) {
  */
 function buildDailyCalcHtml(sk, mv, fp, p, today, L) {
   const ty = today.getFullYear(), tm = today.getMonth() + 1, td = today.getDate();
-  const todayJdn = jdn(ty, tm, td);
   const blocks = [];
 
   /* 数秘術 パーソナルイヤー・マンス・デー */
@@ -548,11 +567,7 @@ function buildDailyCalcHtml(sk, mv, fp, p, today, L) {
     </div>`);
 
   /* 生まれてからの日数 */
-  const born = jdn(p.y, p.m, p.d);
-  const lived = todayJdn - born;
-  let nextBd = jdn(ty, p.m, p.d);
-  if (nextBd < todayJdn) nextBd = jdn(ty + 1, p.m, p.d);
-  const toBd = nextBd - todayJdn;
+  const { born, lived, toBd } = lifeDays(p, today);
   const nextRound = (Math.floor(lived / 1000) + 1) * 1000;
   blocks.push(`
     <div class="dk">
@@ -927,6 +942,7 @@ function render(v) {
   const flow = dailyFlow(p, sk, fp, today, 7, DAILY_POOLS);
   const wc = worldCalendarsOf(y, m, d, hour, minute);
 
+  if (resultAge) resultAge.innerHTML = buildAgeHtml(p, today); // 公開直後に古いHTMLと組み合わさっても止まらないように
   resultBody.innerHTML = buildProfileHtml(p);
   westernBody.innerHTML = buildWesternHtml(w);
   sanmeiBody.innerHTML = buildSanmeiHtml(fp, hasTime, pref ? pref[0] : "");

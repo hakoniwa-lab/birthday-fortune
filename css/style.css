@@ -1319,3 +1319,15 @@ h2[id$="-list"] { scroll-margin-top: 16px; }
 .crumb a { display: inline-block; padding: 6px 0; }
 /* 9 見出しの下の「ほかの道具の一覧」を、ほかのリンクと同じ色に(既定の青だった) */
 .app-header__lead a { color: var(--color-primary); }
+
+/* 「この記事で分かること」の各行から節へ飛ぶ(2026-12-13、生成元 tools/koyomi-articles/wakaru_toc.py) */
+.wakaru a { display: block; padding: 4px 0; }
+.card--article :is(h2, h3)[id] { scroll-margin-top: 16px; }
+
+/* 生まれ日診断の結果のいちばん上に、満年齢・数え年・日数(2026-12-13) */
+.result-age { margin: 0 0 14px; text-align: center; }
+.result-age p { margin: 0; }
+.result-age__birth { font-size: 0.85rem; color: var(--color-text-muted); }
+.result-age__main { font-size: 1.5rem; font-weight: 800; line-height: 1.5; }
+.result-age__sub { font-size: 0.85rem; color: var(--color-text-muted); }
+.result-age__sub span { display: inline-block; margin: 0 6px; }
