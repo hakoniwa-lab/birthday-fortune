@@ -436,6 +436,7 @@ const GUIDE_OF = {
   十死日: ["jushibi-jisshibi", "避けるとされること"],
   流財日: ["ryuzaibi", "本当の意味"],
   往亡日: ["oumounichi", "避けるとされること"],
+  帰忌日: ["kikonichi", "避けるとされること"],
   月破大耗: ["geppa-taimou", "避けるとされること"],
   己巳の日: ["tsuchinotomi", "己巳の日にやること・避けること"],
   巳の日: ["tsuchinotomi", "巳の日と己巳の日の違い"],
